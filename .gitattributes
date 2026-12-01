@@ -6,4 +6,5 @@
 *.pdf binary
 *.parquet binary
 /publication/tables/*.csv -text
+/simulation_platform/generated/** linguist-generated=true
 

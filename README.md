@@ -28,11 +28,21 @@ python reproduce.py bench
 
 `verify` checks the frozen numerical records, upstream input registrations and observation source mappings. It regenerates the seven tables and compares their contents byte for byte with the reference CSVs. `tables` places a fresh copy in `build/tables/`. `bench` evaluates analytical port-power predictions against 16 published prototype measurements. These commands work with the repository alone.
 
+## Install the experiment data
+
+Download the [public input archive](https://github.com/ganyuan8888888/multiport-sst-compute-flexibility/releases/download/v1.0.0/upstream-inputs-public.zip) and the [computational supplement](https://github.com/ganyuan8888888/multiport-sst-compute-flexibility/releases/download/v1.0.0/supplementary-calculation-records.zip). The first archive contains 47 upstream files, including the original market-price snapshot. The second contains 1,462 study-generated intermediate records. From the repository root, run the following commands with the paths to your downloads.
+
+```sh
+python -m zipfile -e /path/to/upstream-inputs-public.zip data
+python reproduce.py fetch all
+python reproduce.py prepare --supplement /path/to/supplementary-calculation-records.zip
+```
+
+The installer retrieves the remaining four files from their publishers and checks all 51 inputs against the [source manifest](metadata/upstream_sources.json). With an existing, complete offline mirror, use `python reproduce.py fetch all --archive /path/to/upstream-inputs.zip`. The [data guide](data/README.md) and [source attributions](docs/upstream_attribution.md) describe the datasets.
+
 ## Run an experiment or a plant
 
 ```sh
-python reproduce.py fetch all
-python reproduce.py prepare --supplement /path/to/supplementary-calculation-records.zip
 python reproduce.py module r4_partition_checks
 python reproduce.py simscape switched
 python reproduce.py experiment r6
@@ -41,7 +51,7 @@ python reproduce.py run-tables
 
 `prepare` seeds a working directory under `build/run/` from the reference records. The optional supplement contains archived prerequisites and intermediate states for detailed studies. An experiment replaces its own outputs in that working directory. `run-tables` reports the current contents of that directory in `build/run-tables/`. This permits one study to be rerun while other tables continue to use their registered reference records. The exact stage names and software requirements are documented in the platform and case-study guides.
 
-For an offline dataset installation, substitute `python reproduce.py fetch all --archive /path/to/upstream-inputs.zip`. Source URLs and individual digests are in [the upstream manifest](metadata/upstream_sources.json). Use `python reproduce.py --help` for the command list.
+Use `python reproduce.py --help` for the command list.
 
 ## Method definitions
 
@@ -53,4 +63,3 @@ For an offline dataset installation, substitute `python reproduce.py fetch all -
 | M4 | The M3 normal-state dynamics with pre-fault constraints derived from post-fault recovery requirements. |
 
 The [controller guide](docs/methods.md) links each decision model to its source files. The [method definitions](data/baseline_method_sources.json) record the two reference papers, the mechanisms retained, and the scope of each case-study implementation.
-

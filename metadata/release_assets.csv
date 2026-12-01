@@ -1,3 +1,4 @@
-archive,members,bytes,sha256,command
-upstream-inputs.zip,51,262755660,e5e5020cb22d5b936ca3a9bd3506afb3bf368e88bd6d8c3722bec0d72ba11423,fetch all --archive
-supplementary-calculation-records.zip,1462,445219753,4b6047e5d2c444f270031effbd65c69611bdcb572cce61f91c51dc8f30de4eef,prepare --supplement
+archive,members,bytes,sha256,command,availability
+upstream-inputs.zip,51,262755660,e5e5020cb22d5b936ca3a9bd3506afb3bf368e88bd6d8c3722bec0d72ba11423,fetch all --archive,Local complete mirror
+supplementary-calculation-records.zip,1462,445219753,4b6047e5d2c444f270031effbd65c69611bdcb572cce61f91c51dc8f30de4eef,prepare --supplement,GitHub release v1.0.0
+upstream-inputs-public.zip,49,261248794,e27dd7544349df78a4ba8daa042311a0a142fd9168311206aa0d70cec3e44f38,"Extract into data, then fetch all",GitHub release v1.0.0
