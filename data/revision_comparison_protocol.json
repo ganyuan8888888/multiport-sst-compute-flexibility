@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "method_order": [
+    "M1",
+    "M2",
+    "M3",
+    "M4"
+  ],
+  "fixed_controls": {
+    "grid": "same 33-bus feeder, same background, converter and bank bounds",
+    "information": "same external forecasts and task releases; internal model is a method decision",
+    "normal_M3_M4": "same scheduler/plant and internal controller for strict ablations; only predecessor constraint toggled",
+    "faults": "slots 48,96,144,168,216,252 × outages A,B,C, 1800 s deadline, equal rack counts 0,3,6,9,12",
+    "pressure": "retain all 5×5 R19a mean-load and within-gang lag levels. Pooled energy uses total demand denominator",
+    "fault_masks": "at each slot select a single pre-event mask using known queue, scheduled seat membership, severity endpoints .85 and 1.4. Replay same identity as a second test across the four methods",
+    "loss_calibration": "train on independent generated static port-power workpoints bounded by nominal plant; fixed RNG; entire recorded M1-M4 days held out. Calibration reference is device commutation simulation",
+    "dated_optimization": "Second experiment on all 30 paired market days, 390 jobs including 39 whose commitments may move. Rotate open IDs by calendar date modulo ten; cap every integer solve at 24 s and 1.4% target gap; all methods receive identical 9 standby racks. Charge metered energy, storage throughput, task migration and delay. Keep relative device fatigue separate from cash. Record every day and stage, including empty restoration statistics when no fault occurs.",
+    "historical_prices": "Pacific May 2–31, 2017 NP15 DAM, same dates as 30 feeder backgrounds and all methods. Report historical price settlement on committed schedules and separate duration of online AC redispatch",
+    "inference": "same exact request stream and dedicated server reservation for all four; queue timings from event log; equality is admissible",
+    "fault_masks_robust_all_candidates": "After discovering endpoint time indexing, select a new single common mask using maximum ex ante gang exposure across all four issued layouts at the existing two relay endpoints. Use all 18 mid-severity cases at every budget without outcome-based selection. Preserve the earlier common rack-masks based on M4 alone separately."
+  },
+  "combined_pressure": {
+    "design": "Apply all three registered levels to every issued schedule. First 168 intervals determine the physical thermal memory. A measured 300 s window ends at 14:05, then A, B and C are each removed for 30 minutes. Each policy keeps its own pre-issued jobs and receives identical equipment and linkage assumptions at that level.",
+    "levels": [
+      {"name":"nominal","per_server_power":1.0,"within_gang_lag":1.0,"battery_fraction":1.0,"feeder_pu":1.04,"link_fraction":1.0,"armed_racks":9},
+      {"name":"intermediate","per_server_power":1.075,"within_gang_lag":0.5,"battery_fraction":0.9,"feeder_pu":1.03,"link_fraction":0.8,"armed_racks":6},
+      {"name":"tight","per_server_power":1.15,"within_gang_lag":0.0,"battery_fraction":0.8,"feeder_pu":1.02,"link_fraction":0.6,"armed_racks":3}
+    ],
+    "basis": "Load and lag levels belong to the registered R19a grid. Battery, feeder, link and rack ranges are inside the R16, R19b and common fault studies. Power and energy ratings, recorded slow commands and initial battery energy are scaled by the same battery fraction.",
+    "outputs": "Report normal PCC, winding, voltage, per-chip temperature, measured feeder limits, recovery debt and completion for every level, port and method. Relative effects are conditional on the 14:00 issued job commitments. No external replication is claimed."
+  },
+  "judgment": {
+    "deterministic": "first verify hard limits and physical balance; a numerical rank alone does not establish engineering relevance. Unknown engineering tolerances remain PARTIAL",
+    "uncertainty": "resolve beyond measured integration or reference error and report paired results, include all failures and ties",
+    "effort": "separate offline certification, set query, full scheduling and independent replay; costs exclude optimization penalties",
+    "counting": "cap overall mission success at 100%; one scenario equals 5.56 percentage points for 18 trials. Do not treat sensitivity sweeps as independent random draws",
+    "weak_network": "common 5 min sampling; differences shorter than one interval unresolved; retain engineering reference as engineering estimate",
+    "energy": "branch thermal/bus/switched replay validation with absolute error + scale of the fluctuating component; nominal bus voltage is an auxiliary normalization"
+  }
+}

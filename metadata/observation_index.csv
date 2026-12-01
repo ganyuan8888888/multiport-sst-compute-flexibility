@@ -1,0 +1,81 @@
+study_group,observation,quantity,input_manifest
+R01,R01a,H100 training power,metadata/observation_inputs/R01a.json
+R01,R01b,B200 training power,metadata/observation_inputs/R01b.json
+R01,R01c,Workload power spectrum,metadata/observation_inputs/R01c.json
+R01,R01d,Held-out power residuals,metadata/observation_inputs/R01d.json
+R02,R02a,Daily port power transfer,metadata/observation_inputs/R02a.json
+R02,R02b,Switching-cycle winding current,metadata/observation_inputs/R02b.json
+R02,R02c,Winding current versus load share,metadata/observation_inputs/R02c.json
+R02,R02d,Winding current and headroom,metadata/observation_inputs/R02d.json
+R03,R03a,Closed-loop decay rates,metadata/observation_inputs/R03a.json
+R03,R03b,Dominant pole locations,metadata/observation_inputs/R03b.json
+R03,R03c,Self and mutual port impedances,metadata/observation_inputs/R03c.json
+R03,R03d,Return-difference singular values,metadata/observation_inputs/R03d.json
+R04,R04a,Port B gain response,metadata/observation_inputs/R04a.json
+R04,R04b,Port B phase response,metadata/observation_inputs/R04b.json
+R04,R04c,Bus voltage after load steps,metadata/observation_inputs/R04c.json
+R04,R04d,Voltage and current transients,metadata/observation_inputs/R04d.json
+R05,R05a,Task placement and port loads,metadata/observation_inputs/R05a.json
+R05,R05b,Aggregate power and spectrum,metadata/observation_inputs/R05b.json
+R05,R05c,Winding ripple and copper loss,metadata/observation_inputs/R05c.json
+R05,R05d,Time–frequency loss distribution,metadata/observation_inputs/R05d.json
+R06,R06a,Spectral cross-term loss,metadata/observation_inputs/R06a.json
+R06,R06b,Single-channel compensation limit,metadata/observation_inputs/R06b.json
+R06,R06c,Loss under storage limits,metadata/observation_inputs/R06c.json
+R06,R06d,Timing and storage coordination,metadata/observation_inputs/R06d.json
+R07,R07a,Port demand comparison,metadata/observation_inputs/R07a.json
+R07,R07b,Device loss and junction temperature,metadata/observation_inputs/R07b.json
+R07,R07c,Cycle-range distribution,metadata/observation_inputs/R07c.json
+R07,R07d,Thermal cycling and damage evolution,metadata/observation_inputs/R07d.json
+R08,R08a,Electrical and thermal limits,metadata/observation_inputs/R08a.json
+R08,R08b,Initial temperature and flexibility,metadata/observation_inputs/R08b.json
+R08,R08c,Remaining fatigue budget,metadata/observation_inputs/R08c.json
+R08,R08d,Sensitivity to load history,metadata/observation_inputs/R08d.json
+R09,R09a,Power redistribution and utilization,metadata/observation_inputs/R09a.json
+R09,R09b,Fault-isolation transients,metadata/observation_inputs/R09b.json
+R09,R09c,Temperature and decay margin,metadata/observation_inputs/R09c.json
+R09,R09d,Compute service at healthy ports,metadata/observation_inputs/R09d.json
+R10,R10a,Certified recovery region,metadata/observation_inputs/R10a.json
+R10,R10b,Temperature and recoverable backlog,metadata/observation_inputs/R10b.json
+R10,R10c,Recovery regions by deadline,metadata/observation_inputs/R10c.json
+R10,R10d,Recovery-constrained P–Q limits,metadata/observation_inputs/R10d.json
+R11,R11a,Compute service after isolation,metadata/observation_inputs/R11a.json
+R11,R11b,Durable work and backlog,metadata/observation_inputs/R11b.json
+R11,R11c,Healthy-port reserves and temperature,metadata/observation_inputs/R11c.json
+R11,R11d,Recovery time and rollback,metadata/observation_inputs/R11d.json
+R12,R12a,Replayed and certified regions,metadata/observation_inputs/R12a.json
+R12,R12b,Certified local power region,metadata/observation_inputs/R12b.json
+R12,R12c,Independent feasibility tests,metadata/observation_inputs/R12c.json
+R12,R12d,Directional flexibility limits,metadata/observation_inputs/R12d.json
+R13,R13a,Successive partition levels,metadata/observation_inputs/R13a.json
+R13,R13b,Nonlinear remainder bounds,metadata/observation_inputs/R13b.json
+R13,R13c,Coverage and boundary error,metadata/observation_inputs/R13c.json
+R13,R13d,Uncertified decisions by constraint,metadata/observation_inputs/R13d.json
+R14,R14a,Robust objective bounds,metadata/observation_inputs/R14a.json
+R14,R14b,Worst-case loss and optimality gap,metadata/observation_inputs/R14b.json
+R14,R14c,Certification and query times,metadata/observation_inputs/R14c.json
+R14,R14d,Solve time versus problem size,metadata/observation_inputs/R14d.json
+R15,R15a,"Workload, feeder demand and price",metadata/observation_inputs/R15a.json
+R15,R15b,Daily grid import,metadata/observation_inputs/R15b.json
+R15,R15c,Training and inference schedule,metadata/observation_inputs/R15c.json
+R15,R15d,Battery dispatch and state of charge,metadata/observation_inputs/R15d.json
+R16,R16a,Flexibility in the P–Q plane,metadata/observation_inputs/R16a.json
+R16,R16b,Grid import and reactive power,metadata/observation_inputs/R16b.json
+R16,R16c,Feeder voltage over 24 hours,metadata/observation_inputs/R16c.json
+R16,R16d,Voltage extrema and violations,metadata/observation_inputs/R16d.json
+R17,R17a,Port loads during training,metadata/observation_inputs/R17a.json
+R17,R17b,Grid power fluctuations,metadata/observation_inputs/R17b.json
+R17,R17c,Spectra and band power,metadata/observation_inputs/R17c.json
+R17,R17d,Bus ripple and winding current,metadata/observation_inputs/R17d.json
+R18,R18a,Junction temperatures by bridge,metadata/observation_inputs/R18a.json
+R18,R18b,Switch-level fatigue,metadata/observation_inputs/R18b.json
+R18,R18c,Four-hour operating costs,metadata/observation_inputs/R18c.json
+R18,R18d,Cost and recovery by reserve level,metadata/observation_inputs/R18d.json
+R19,R19a,Stability and reactive headroom,metadata/observation_inputs/R19a.json
+R19,R19b,Recovery across thermal states,metadata/observation_inputs/R19b.json
+R19,R19c,Recovery by port and deadline,metadata/observation_inputs/R19c.json
+R19,R19d,Parameter sensitivity across trials,metadata/observation_inputs/R19d.json
+R20,R20a,Bus A near the stability boundary,metadata/observation_inputs/R20a.json
+R20,R20b,Bus C under synchronized training,metadata/observation_inputs/R20b.json
+R20,R20c,Junction temperature by mesh size,metadata/observation_inputs/R20c.json
+R20,R20d,Rack voltage and current after isolation,metadata/observation_inputs/R20d.json

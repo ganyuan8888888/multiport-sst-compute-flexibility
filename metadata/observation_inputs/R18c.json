@@ -1,0 +1,13 @@
+{
+  "id": "R18c",
+  "inputs": {
+    "results/day_input.npz": "743317018db7baf199224114190263ce40d591bde96178a23c15e96ae7f4891d",
+    "results/day_M1NativeRequest.npz": "8dbe97c783aed291d02a4a75764b06d881d54e331fe2fafaf92756c7122c6415",
+    "results/day_M2NativeRequest.npz": "8e675126632260d9643867751358ddd291ae1c28eb9f18feb3277bade8067669",
+    "results/day_M3NativeRequest.npz": "818c0cd98bc2f0939d686d0bc888e65170993707ab73b5d81c22cedf79d8344d",
+    "results/day_M4VoltageExchange.npz": "7c0d3b0053159fc500ccfd879d68a6168b7781f56a1f9e73f481e6a3e97e4ab6",
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81",
+    "results/r5_request_native_slots.csv": "3424e0b3af6a3a98c7d1570c611a523193217775a4198bfbdf4e312793dbcaa2",
+    "results/r5_request_regulated_witness_local_efficient_slots.csv": "916721ce4f67e6f39aa5f20568cc7510841d6bcb4332b4282a60ef790907cc7e"
+  }
+}

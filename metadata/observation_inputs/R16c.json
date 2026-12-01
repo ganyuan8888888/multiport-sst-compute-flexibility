@@ -1,0 +1,13 @@
+{
+  "id": "R16c",
+  "inputs": {
+    "data/com_1040.parquet": "5715b868726b7b2c8b50add832f133b98eb3c58e754ada98c273457be4a44c87",
+    "data/com_1056.parquet": "177962f1af0deda563b7a91ed6d7a3ae4fcf2d878aeddc1b31bc9e3b00beaa3e",
+    "data/com_1101.parquet": "683ec2ca94cebd3c6959ac1726d20ada2da38ca8c891f43c693dcbe59f8dbb19",
+    "data/com_1102.parquet": "578f5a5a22e388661664aef642705bf2e40765d169eea48572fc98be1d484093",
+    "results/day_M4VoltageExchange.npz": "7c0d3b0053159fc500ccfd879d68a6168b7781f56a1f9e73f481e6a3e97e4ab6",
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81",
+    "results/r5_request_native_slots.csv": "3424e0b3af6a3a98c7d1570c611a523193217775a4198bfbdf4e312793dbcaa2",
+    "results/r5_request_regulated_witness_local_efficient_slots.csv": "916721ce4f67e6f39aa5f20568cc7510841d6bcb4332b4282a60ef790907cc7e"
+  }
+}

@@ -1,0 +1,9 @@
+name: multiport-sst-flexibility
+channels:
+  - defaults
+dependencies:
+  - python=3.9.19
+  - pip
+  - pip:
+      - -r requirements.txt
+

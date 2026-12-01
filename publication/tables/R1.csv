@@ -1,0 +1,9 @@
+Quantity,Reference data or model,MAE,RMSE,Maximum absolute error,Relative error (%)
+H100 workload power (kW),Public H100 measurements,0.1408,0.1813,1.0556,6.6156
+B200 workload power (kW),Public B200 measurements,0.1193,0.1547,1.7321,4.3900
+Port power transfer (W),Four-port prototype measurements,39.2999,53.3652,128.3919,4.2028
+Winding RMS current (A),25 ns switching replay,0.0744,0.0864,0.1503,0.8416
+Dynamic port voltage (V),Independent Simscape simulation,1.63e-06,1.95e-06,4.34e-06,0.0007
+Frequency response magnitude / phase (mV/kW / °),Independent frequency injection,0.003036 / 0.017701,0.005624 / 0.023566,0.035953 / 0.111722,0.014474 / 0.024189
+Device loss (W),Datasheet switching energy curves,0.0686,0.0806,0.1147,0.0789
+Junction temperature (°C),Fine-mesh electrothermal simulation,0.0179,0.0181,0.0222,1.2284

@@ -1,0 +1,7 @@
+state,archive_states,same_initial_state,in_event_replay
+Interior A,864,0,0
+Interior B,864,0,0
+Boundary C,864,0,0
+Exterior A,864,0,0
+Hot state B,864,0,0
+Low storage C,864,0,0

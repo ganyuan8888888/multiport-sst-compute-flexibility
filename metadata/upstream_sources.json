@@ -1,0 +1,308 @@
+[
+  {
+    "name": "training.zip",
+    "url": "https://ndownloader.figshare.com/files/62953543",
+    "bytes": 209685111,
+    "sha256": "c0ccebea568612f5445b70c3baa7ce659935a949e5cc8f345a0af907739fa6f3"
+  },
+  {
+    "name": "case33bw.m",
+    "url": "https://raw.githubusercontent.com/MATPOWER/matpower/master/data/case33bw.m",
+    "bytes": 4866,
+    "sha256": "b40831eeb444669ae876e2996f0dda9f05cd83e81b314b8dfca51e4890cca95d"
+  },
+  {
+    "name": "azure_conv.csv",
+    "url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/master/data/AzureLLMInferenceTrace_conv.csv",
+    "bytes": 719188,
+    "sha256": "2f1e5b666d4e3055fdbba98598ce2ec307767b9064e03e2fa46676dbcc7d0bf8"
+  },
+  {
+    "name": "azure_code.csv",
+    "url": "https://raw.githubusercontent.com/Azure/AzurePublicDataset/master/data/AzureLLMInferenceTrace_code.csv",
+    "bytes": 320117,
+    "sha256": "54e9a6d2a4bd06ba1e060304b900abbc74cbea53de96506e60fe5bb4f2277fb6"
+  },
+  {
+    "name": "ali_task.tar.gz",
+    "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_task_table.tar.gz",
+    "bytes": 35514117,
+    "sha256": "cd1d6dc3215d2a8607ccf6b6dd952b5db776df86926c73259fea7c1499ac40e5"
+  },
+  {
+    "name": "caiso.zip",
+    "url": "https://oasis.caiso.com/oasisapi/SingleZip?queryname=PRC_LMP&startdatetime=20240501T07:00-0000&enddatetime=20240502T07:00-0000&version=1&market_run_id=DAM&node=TH_NP15_GEN-APND&resultformat=6",
+    "bytes": 1672,
+    "sha256": "d4397f71d9caaa7835f88c5a2cd7b68efbaaa2fc6f637b34769b1b92d3d50764"
+  },
+  {
+    "name": "wolfspeed.pdf",
+    "url": "https://assets.wolfspeed.com/uploads/2023/05/Wolfspeed_CAB008A12GM3_data_sheet.pdf",
+    "bytes": 1025500,
+    "sha256": "044f8eacff69d43a4c85f65a1390499e8ea9ea236c803eb14f61008f8fa525d1"
+  },
+  {
+    "name": "smart/Master.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Master.dss",
+    "bytes": 507,
+    "sha256": "2756f98588771128f36d313aa8c2524addff88c35cd5d7057b41210768dbc5cf"
+  },
+  {
+    "name": "smart/Lines.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Lines.dss",
+    "bytes": 11573,
+    "sha256": "f7fc38ca49b0a3cba3aa29120162a14845135c61e86fcff638268c0b565f3b80"
+  },
+  {
+    "name": "smart/LineCodes.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/LineCodes.dss",
+    "bytes": 5795,
+    "sha256": "e856abd654ccbc9d4f9fcde2e17b908cc5ae8da198dfbf4997c70e31b0a9d201"
+  },
+  {
+    "name": "smart/Transformers.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Transformers.dss",
+    "bytes": 3929,
+    "sha256": "28110a6a0c0132db65b7552d6dc2b2087ae9d1b136fad316951da41f49d1d207"
+  },
+  {
+    "name": "smart/Loads.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Loads.dss",
+    "bytes": 4511,
+    "sha256": "7b036378798c6df9eef71ebf80e313b626a1d2f467d799e4d41fcd6f7f8b4632"
+  },
+  {
+    "name": "smart/Buscoords.dss",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Buscoords.dss",
+    "bytes": 4010,
+    "sha256": "923fec6045a53599299bee72e57b5f912a3aa3d16971927d7aebf1fe6869fb5c"
+  },
+  {
+    "name": "smart/Intermediates.txt",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/scenarios/base_timeseries/opendss_no_loadshapes/p1uhs0_1247/p1uhs0_1247--p1udt104/Intermediates.txt",
+    "bytes": 17216,
+    "sha256": "a3ba1ad373657a1abe3275e271dd6ece0384f0542446fc731bf59152063f062f"
+  },
+  {
+    "name": "com_1040.parquet",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/load_data/com_1040.parquet",
+    "bytes": 3339951,
+    "sha256": "5715b868726b7b2c8b50add832f133b98eb3c58e754ada98c273457be4a44c87"
+  },
+  {
+    "name": "com_1056.parquet",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/load_data/com_1056.parquet",
+    "bytes": 2617951,
+    "sha256": "177962f1af0deda563b7a91ed6d7a3ae4fcf2d878aeddc1b31bc9e3b00beaa3e"
+  },
+  {
+    "name": "com_1101.parquet",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/load_data/com_1101.parquet",
+    "bytes": 3490004,
+    "sha256": "683ec2ca94cebd3c6959ac1726d20ada2da38ca8c891f43c693dcbe59f8dbb19"
+  },
+  {
+    "name": "com_1102.parquet",
+    "url": "https://oedi-data-lake.s3.amazonaws.com/SMART-DS/v1.0/2017/SFO/P1U/load_data/com_1102.parquet",
+    "bytes": 2433177,
+    "sha256": "578f5a5a22e388661664aef642705bf2e40765d169eea48572fc98be1d484093"
+  },
+  {
+    "name": "mlperf_H100.txt",
+    "url": "https://raw.githubusercontent.com/mlcommons/inference_results_v5.0/0bc17ab3f4b33f730d7869e04cc29cb70835e513/closed/NVIDIA/results/DGX-H100_H100-SXM-80GBx8_TRT/llama2-70b-99/Server/performance/run_1/mlperf_log_summary.txt",
+    "bytes": 3143,
+    "sha256": "fa90d4aabceb98c92e6f8978fabd1af45e318cd951603fcecf8a11195559c958"
+  },
+  {
+    "name": "mlperf_B200.txt",
+    "url": "https://raw.githubusercontent.com/mlcommons/inference_results_v5.0/0bc17ab3f4b33f730d7869e04cc29cb70835e513/closed/NVIDIA/results/B200-SXM-180GBx8_TRT/llama2-70b-99/Server/performance/run_1/mlperf_log_summary.txt",
+    "bytes": 3143,
+    "sha256": "9c8aa83658f92a88d126ec079dc52753985167d20217fb6517fad8e5f0d06050"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay01_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay01_2017.pdf",
+    "bytes": 140755,
+    "sha256": "ce7cc86a4523c812cf08e1b7bf608c33c0f1bab6545692ee66281a98fbc3521a"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay02_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay02_2017.pdf",
+    "bytes": 140845,
+    "sha256": "8e6871ffdeb7b750519ca8032f34bd895f6cb9cedcb61b02d0258b868906d9cf"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay03_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay03_2017.pdf",
+    "bytes": 140647,
+    "sha256": "dc01b1d53f08635eb2482898c0f640684453789ccb44150a9995f465f3e369a0"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay04_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay04_2017.pdf",
+    "bytes": 140734,
+    "sha256": "e06157aba167dce7478626480c3792527a8a3131a0d16d9684ebe8925ab6d6c6"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay05_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay05_2017.pdf",
+    "bytes": 140793,
+    "sha256": "116b71f9b86ade737a58419b52ae77ee3c0bb76961a9dedb23552732c3a2c80f"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay06_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay06_2017.pdf",
+    "bytes": 140565,
+    "sha256": "0709bbe6562824c058ea93c9c44d0a237279d2213efb800417f50ceef703cb09"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay07_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay07_2017.pdf",
+    "bytes": 140478,
+    "sha256": "927cb0f8af4f46cc4ffba40544cf8ace31424e7e1023f61b8d0170a9987afcaa"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay08_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay08_2017.pdf",
+    "bytes": 140655,
+    "sha256": "96bae455515ab3ca69605cf7f52a331cd472010a8fcc68d01014ae5540ba7416"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay09_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay09_2017.pdf",
+    "bytes": 140762,
+    "sha256": "0bc5127808c1e35c8714fe39e521b0aa90d62c6f01540f95368e284479bae9b0"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay10_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay10_2017.pdf",
+    "bytes": 140769,
+    "sha256": "b85912de0ed5e812faed3312f3340335913ac3fe7cad671686ecf72ced1ed9ac"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay11_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay11_2017.pdf",
+    "bytes": 140653,
+    "sha256": "57401f34b47a254e94da7f1898f9967b2d2d5cd99fc78f508d31a6c93d7c3bc4"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay12_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay12_2017.pdf",
+    "bytes": 140673,
+    "sha256": "c77824ba981cefc5cca10d5e53e9ca0b41d7520dfefeed54ba05ad8ede9b8884"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay13_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay13_2017.pdf",
+    "bytes": 140543,
+    "sha256": "94a64209723e00a9ff81d9c1dcce1f96a1bdffd634130958166773c45f02f684"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay14_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay14_2017.pdf",
+    "bytes": 140024,
+    "sha256": "2ed209deca1971ccae4964426885c50cd003ae691374cae6734f010c8f64c565"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay15_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay15_2017.pdf",
+    "bytes": 140687,
+    "sha256": "0709b4388b92f4cb712196865e745d896a0ccf797eda9d15d121b570aa0b5923"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay16_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay16_2017.pdf",
+    "bytes": 140573,
+    "sha256": "c8bc51fc97caa503b38209d47d5d7c7e55724bceb9810410629bc664cf4ba298"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay17_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay17_2017.pdf",
+    "bytes": 140899,
+    "sha256": "313ff875cee2fce499fb7c4a2f4db42657293d4f439c90a21328cc1eb4e25f7a"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay18_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay18_2017.pdf",
+    "bytes": 140579,
+    "sha256": "6de77818e06eed799bac65f261a608716a5ce2ac8ef2a277e886c8ed7b2a4ca2"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay19_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay19_2017.pdf",
+    "bytes": 140649,
+    "sha256": "94169a8ee10e7149f8f377b86ca0ae39ca23ea851f17e62436be36be51d2a7f1"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay20_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay20_2017.pdf",
+    "bytes": 140514,
+    "sha256": "9da1135b1500ab102af378bb6633a7d9a131bdfd1762ce20725fd6a587656813"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay21_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay21_2017.pdf",
+    "bytes": 140281,
+    "sha256": "f462a85cc4532aa7e16bd6623374448b7bd755f31ff1827bd96323f384a2b5d0"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay22_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay22_2017.pdf",
+    "bytes": 141107,
+    "sha256": "2cc390de6ec229407e42138514f9160abe07d7c255644458ef945320426c51b0"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay23_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay23_2017.pdf",
+    "bytes": 141012,
+    "sha256": "22986c5ad1627fe67dc31bc369e70b1eab7a6308c73033b3872e382ac50fa706"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay24_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay24_2017.pdf",
+    "bytes": 140923,
+    "sha256": "3179bc8a697c503c31fe39a3b1ca9bfda434a54da1115445d778c7d54054fe12"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay25_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay25_2017.pdf",
+    "bytes": 140523,
+    "sha256": "025b3d9f86aed626916716d0e4477ffcce1786b39bdbafbdc46d7d916bc4a454"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay26_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay26_2017.pdf",
+    "bytes": 140673,
+    "sha256": "fd4904ca5ffa3c2fd428fb6c60458b9b4c2500984b768f138969aca976c5d6be"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay27_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay27_2017.pdf",
+    "bytes": 140305,
+    "sha256": "2e449719e660138fda5ac0ba9f54d8aeaef72551aa3fd2b76104af48a2508c10"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay28_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay28_2017.pdf",
+    "bytes": 140222,
+    "sha256": "445a08aa93859a8779867eaddcb1b5da46b47e600113df75b64a9b061e0d8454"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay29_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay29_2017.pdf",
+    "bytes": 140607,
+    "sha256": "468c1cb2b5741b51f6b7bf1729f03e2e96e0b9f23a3ec748f59bbcba756e7a50"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay30_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay30_2017.pdf",
+    "bytes": 140527,
+    "sha256": "ba85655d9fcce9751cf78c418c08c5fcf8fb70f078ed6b1a74fa667270769826"
+  },
+  {
+    "name": "caiso_2017/day-aheaddailymarketwatchmay31_2017.pdf",
+    "url": "https://www.caiso.com/documents/day-aheaddailymarketwatchmay31_2017.pdf",
+    "bytes": 140796,
+    "sha256": "05e1600e2389e2314aa72f8bb8ea908a96f6bb40425eb35d97ebca7cf8bc8f21"
+  }
+]

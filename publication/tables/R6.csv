@@ -1,0 +1,11 @@
+Metric,M1,M2,M3,M4
+Recovery time (s),1685.2,1631.1,1700.5,1555.7
+Computational work recovered by the deadline (%),67.80,69.41,65.96,100.00
+Uncompleted critical work (server·s),4382.5,4026.2,4567.7,0.0
+Uncommitted work lost (server·s),2982.5,2435.0,3527.2,0.0
+Migrated data (GB),1103.18,1005.74,1052.24,0.00
+Maximum healthy-port loading (%),72.83,61.21,60.41,50.38
+Minimum post-fault dynamic stability margin (s⁻¹),15.048,15.246,15.675,16.180
+Maximum post-fault junction temperature (°C),55.38,57.26,55.80,54.89
+Post-fault storage reserve (kWh),28.00,28.00,28.87,66.33
+Additional recovery cost (USD),0.3733,0.3426,0.3592,0.0000

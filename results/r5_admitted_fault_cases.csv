@@ -1,0 +1,19 @@
+method,failed_port,fault_slot,horizon_min,affected_jobs,durable_jobs,initial_debt_server_s,final_debt_server_s,rollback_at_fault_server_s,interrupted_service_server_s,inference_reserved_server_s,restored_payload_GB,recovery_electricity_kWh,recovery_electricity_USD,healthy_dc_current_peak_A,surviving_reserve_min_kWh,last_durable_s,native_jobs,electrically_transferred_racks,all_restored,healthy_due_shortfall_server_s,armed_racks,recovery_bank_status,recovery_bank_residual,schedule
+M4,1,48,30.0,2,2,13995.0,0.0,0.0,0.0,12900.0,0.0,0.0,0.0,223.46794228551985,67.2397433573553,1423.8180516318134,2,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,2,48,30.0,4,4,16464.0,0.0,0.0,0.0,12900.0,0.0,0.0,0.0,205.85188227871797,67.2397433573553,1418.266264936021,4,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,3,48,30.0,4,4,14256.0,0.0,0.0,0.0,12900.0,0.0,0.0,0.0,225.29531225884318,71.05692028752043,1746.768733571249,4,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,1,96,30.0,4,4,13806.0,0.0,0.0,0.0,15600.0,0.0,0.0,0.0,227.56143914413286,49.825151435598556,1779.7218559972098,4,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,2,96,30.0,5,5,15402.0,0.0,0.0,0.0,15600.0,0.0,0.0,0.0,206.2253047552241,45.62318533481297,1483.5866946174865,5,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,3,96,30.0,3,3,11943.0,0.0,0.0,0.0,15600.0,0.0,0.0,0.0,204.783791130371,45.62318533481297,1713.261113222139,3,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,1,144,30.0,3,3,16506.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,248.49919856181066,83.06138917818895,1723.1047449825128,3,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,2,144,30.0,3,3,13923.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,242.96020443089859,96.93755949588186,1713.52965219599,3,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,3,144,30.0,4,4,12006.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,234.83873178053784,83.06138917818895,1454.9636239094034,4,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,1,168,30.0,4,4,9351.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,257.60617641599254,103.82834784549274,1428.8890201988906,4,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,2,168,30.0,3,3,11340.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,229.14607243468555,143.019909571383,1064.2195575250298,3,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,3,168,30.0,4,4,12051.0,0.0,0.0,0.0,18600.0,0.0,0.0,0.0,248.49920153615116,103.82834784549274,1527.3914383332158,4,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,1,216,30.0,3,3,11025.0,0.0,0.0,0.0,17100.0,0.0,0.0,0.0,236.0797000956799,118.58380178458425,1422.5340996630694,3,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,2,216,30.0,5,5,17613.0,0.0,0.0,0.0,17100.0,0.0,0.0,0.0,216.41127032776916,136.66797638129577,1747.1736177109706,5,4,True,0.0,9,verified issued schedule after nonlinear replay,0.0,M4VoltageExchange
+M4,3,216,30.0,5,5,13824.0,0.0,0.0,0.0,17100.0,0.0,0.0,0.0,236.06408121766708,118.58380178458425,1747.1736177109706,5,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,1,252,30.0,4,4,8784.0,0.0,0.0,0.0,9900.0,0.0,0.0,0.0,213.00733684741175,113.20905146730993,1454.984692971353,4,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,2,252,30.0,4,4,10314.0,0.0,0.0,0.0,9900.0,0.0,0.0,0.0,215.37571815674033,119.85982113771989,1539.2927168150782,4,4,True,0.0,9,optimized,0.0,M4VoltageExchange
+M4,3,252,30.0,4,4,19287.0,0.0,0.0,0.0,9900.0,0.0,0.0,0.0,208.45384792032075,113.21151045565624,1422.5340996630694,4,4,True,0.0,9,optimized,0.0,M4VoltageExchange

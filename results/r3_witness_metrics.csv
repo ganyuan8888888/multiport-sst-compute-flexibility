@@ -1,0 +1,7 @@
+state,failed_port,inverse,forward,paths,successes,former_successes,firm_debt_30,firm_debt_25,initial_debt,needed_debt_reduction_for_25,former_observed_mean_min,observed_mean_min,former_p50_min,p50_min,capacity_relief,energy_relief,cooling_relief,former_worst_observed_min,worst_observed_min,paths_earlier,paths_later,firm_minutes
+Interior A,1,True,True,64,64,64,38,32,35,3,28.125,24.6875,30.0,25.0,6,0,0,30.0,30.0,42,0,30.0
+Interior B,2,True,True,64,64,64,20,17,18,1,24.0625,20.15625,25.0,20.0,6,0,6,30.0,30.0,46,0,30.0
+Boundary C,3,True,True,64,64,64,24,22,24,2,26.875,22.1875,25.0,20.0,6,2,6,30.0,30.0,56,0,30.0
+Exterior A,1,False,False,64,63,63,10,10,11,1,25.15625,18.4375,25.0,15.0,6,2,6,30.0,30.0,60,0,
+Hot state B,2,True,True,64,64,64,4,3,4,1,15.46875,14.21875,15.0,10.0,6,0,8,30.0,30.0,16,0,30.0
+Low storage C,3,False,False,64,63,63,2,2,3,1,14.6875,12.34375,10.0,10.0,6,2,6,30.0,30.0,30,0,

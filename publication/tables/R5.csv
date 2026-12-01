@@ -1,0 +1,16 @@
+Metric,M1,M2,M3,M4
+Total operating cost (USD),201.975,197.272,205.697,199.204
+Electricity purchase cost (USD),192.834,181.640,188.500,186.848
+Effective computing task completion (%),99.96,99.96,99.96,100.00
+Inference latency P99 (s),23.767,23.767,23.767,14.652
+Delivered active energy flexibility (kWh),299.10,490.49,435.91,509.61
+Reactive support capability (kvar),1291.96,1273.07,1260.65,1260.04
+Minimum bus voltage (p.u.),0.96156,0.96161,0.96210,0.96232
+Maximum voltage deviation (%),3.844,3.839,3.813,3.812
+Grid power ramp (kW/5 min),56.22,28.36,2.93,0.05
+Critical-band oscillation energy (kW²·s),10319.830377,611.122038,0.000378,1.47e-07
+Maximum port current (A),278.96,290.72,204.71,180.81
+Minimum dynamic stability margin (s⁻¹),14.393,14.015,14.833,14.994
+Maximum device junction temperature (°C),42.714,42.170,41.857,41.843
+Accumulated device damage (×10⁻⁴),123.238,64.038,43.643,42.209
+Online solution time (ms),21142.2,4505.1,90476.5,30147.0

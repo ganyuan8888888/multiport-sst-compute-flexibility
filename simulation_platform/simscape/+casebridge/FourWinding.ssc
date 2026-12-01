@@ -1,0 +1,36 @@
+component FourWinding
+% Switched four-winding magnetic link
+nodes
+    a = foundation.electrical.electrical; % A:left
+    b = foundation.electrical.electrical; % B:left
+    c = foundation.electrical.electrical; % C:left
+    d = foundation.electrical.electrical; % D:left
+    n = foundation.electrical.electrical; % N:right
+end
+inputs
+    gate = {[1;1;1;1], '1'}; % gates:left
+end
+outputs
+    winding = {[0;0;0;0], 'A'}; % winding:right
+end
+parameters
+    L = {eye(4)*70e-6+ones(4)*1.85e-3,'H'}; % Differential winding inductance matrix
+    R = {[0.016;0.021;0.024;0.019],'Ohm'}; % Winding resistance
+    initial = {[0;0;0;0],'A'}; % Initial winding currents
+end
+variables
+    i = {value=initial,priority=priority.high};
+    ia={0,'A'}; ib={0,'A'}; ic={0,'A'}; id={0,'A'};
+end
+branches
+    ia : a.i -> n.i;
+    ib : b.i -> n.i;
+    ic : c.i -> n.i;
+    id : d.i -> n.i;
+end
+equations
+    [ia;ib;ic;id] == gate .* i;
+    L*i.der == gate .* [a.v-n.v;b.v-n.v;c.v-n.v;d.v-n.v] - R .* i;
+    winding == i;
+end
+end

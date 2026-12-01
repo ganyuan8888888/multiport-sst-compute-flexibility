@@ -1,0 +1,2 @@
+schedule,operating_points,die_temperatures,max_loss_error_kW,max_junction_error_K
+M4VoltageExchange,288,4608,3.220090860622804e-12,3.367972567502875e-12

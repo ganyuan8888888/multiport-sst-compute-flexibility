@@ -1,0 +1,19 @@
+state,variant,failed_port,guaranteed,firm_min,debt,max_debt,margin,prelaunch,preparation_kWh,lead_min,paths_verified,max_training_pending,p50_min,deadline_misses,capacity_relief,energy_relief,cooling_relief
+Interior A,fixed,1,True,30.0,35,38,3,0,0.0,0,64,0,30.0,0,,,
+Interior A,flexible,1,True,25.0,35,38,3,0,0.0,0,64,4,25.0,0,,,
+Interior A,prepared,1,True,25.0,35,38,3,0,0.0,0,64,4,25.0,0,6.0,0.0,0.0
+Interior B,fixed,2,True,30.0,18,20,2,0,0.0,0,64,0,25.0,0,,,
+Interior B,flexible,2,True,20.0,18,20,2,0,0.0,0,64,4,15.0,0,,,
+Interior B,prepared,2,True,20.0,18,20,2,0,0.0,0,64,4,15.0,0,6.0,0.0,6.0
+Boundary C,fixed,3,True,30.0,24,24,0,0,0.0,0,64,0,25.0,0,,,
+Boundary C,flexible,3,True,30.0,24,24,0,0,0.0,0,64,5,20.0,0,,,
+Boundary C,prepared,3,True,25.0,24,24,0,1,1.5,5,64,4,20.0,0,6.0,2.0,6.0
+Exterior A,fixed,1,False,,11,10,-1,0,0.0,0,64,0,15.0,1,,,
+Exterior A,flexible,1,False,,11,10,-1,0,0.0,0,64,0,15.0,1,,,
+Exterior A,prepared,1,False,,11,10,-1,0,0.0,0,64,0,15.0,1,6.0,2.0,6.0
+Hot state B,fixed,2,True,30.0,4,4,0,0,0.0,0,64,0,15.0,0,,,
+Hot state B,flexible,2,True,15.0,4,4,0,0,0.0,0,64,3,10.0,0,,,
+Hot state B,prepared,2,True,10.0,4,6,2,1,1.5,5,64,3,5.0,0,6.0,0.0,8.0
+Low storage C,fixed,3,False,,3,2,-1,0,0.0,0,64,0,10.0,1,,,
+Low storage C,flexible,3,False,,3,2,-1,0,0.0,0,64,0,10.0,1,,,
+Low storage C,prepared,3,False,,3,2,-1,0,0.0,0,64,0,10.0,1,6.0,2.0,6.0

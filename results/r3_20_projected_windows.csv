@@ -1,0 +1,37 @@
+state,slot,schedule,debt,max_debt_20,deadline20,shortfall
+Interior A,48,M4R3SurvivorHeadroomadvance_only,35,32,False,3
+Interior A,96,M4R3SurvivorHeadroomadvance_only,35,32,False,3
+Interior A,144,M4R3SurvivorHeadroomadvance_only,35,32,False,3
+Interior A,168,M4R3SurvivorHeadroomadvance_only,35,34,False,1
+Interior A,216,M4R3SurvivorHeadroomadvance_only,35,32,False,3
+Interior A,252,M4R3SurvivorHeadroomadvance_only,35,36,True,0
+Interior B,48,M4R3SurvivorHeadroomadvance_only,18,18,True,0
+Interior B,96,M4R3SurvivorHeadroomadvance_only,18,18,True,0
+Interior B,144,M4R3SurvivorHeadroomadvance_only,18,18,True,0
+Interior B,168,M4R3SurvivorHeadroomadvance_only,18,21,True,0
+Interior B,216,M4R3SurvivorHeadroomadvance_only,18,18,True,0
+Interior B,252,M4R3SurvivorHeadroomadvance_only,18,30,True,0
+Boundary C,48,M4R3SurvivorHeadroomadvance_only,24,22,False,2
+Boundary C,96,M4R3SurvivorHeadroomadvance_only,24,22,False,2
+Boundary C,144,M4R3SurvivorHeadroomadvance_only,24,22,False,2
+Boundary C,168,M4R3SurvivorHeadroomadvance_only,24,22,False,2
+Boundary C,216,M4R3SurvivorHeadroomadvance_only,24,22,False,2
+Boundary C,252,M4R3SurvivorHeadroomadvance_only,24,32,True,0
+Exterior A,48,M4R3SurvivorHeadroomadvance_only,11,10,False,1
+Exterior A,96,M4R3SurvivorHeadroomadvance_only,11,10,False,1
+Exterior A,144,M4R3SurvivorHeadroomadvance_only,11,10,False,1
+Exterior A,168,M4R3SurvivorHeadroomadvance_only,11,13,True,0
+Exterior A,216,M4R3SurvivorHeadroomadvance_only,11,10,False,1
+Exterior A,252,M4R3SurvivorHeadroomadvance_only,11,19,True,0
+Hot state B,48,M4R3SurvivorHeadroomadvance_only,4,6,True,0
+Hot state B,96,M4R3SurvivorHeadroomadvance_only,4,6,True,0
+Hot state B,144,M4R3SurvivorHeadroomadvance_only,4,6,True,0
+Hot state B,168,M4R3SurvivorHeadroomadvance_only,4,9,True,0
+Hot state B,216,M4R3SurvivorHeadroomadvance_only,4,6,True,0
+Hot state B,252,M4R3SurvivorHeadroomadvance_only,4,22,True,0
+Low storage C,48,M4R3SurvivorHeadroomadvance_only,3,2,False,1
+Low storage C,96,M4R3SurvivorHeadroomadvance_only,3,2,False,1
+Low storage C,144,M4R3SurvivorHeadroomadvance_only,3,2,False,1
+Low storage C,168,M4R3SurvivorHeadroomadvance_only,3,2,False,1
+Low storage C,216,M4R3SurvivorHeadroomadvance_only,3,2,False,1
+Low storage C,252,M4R3SurvivorHeadroomadvance_only,3,12,True,0

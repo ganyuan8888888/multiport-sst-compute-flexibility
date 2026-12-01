@@ -1,0 +1,15 @@
+# Controller and replay interfaces
+
+The four controllers use a common physical test system. Their access to information before a fault differs. The dispatch programs choose actions. The replay programs independently meter the resulting electrical and service trajectories.
+
+| Method | Normal operation | After loss of a port | Code and provenance |
+|---|---|---|---|
+| M1 | Coordinates admitted workloads and storage using aggregate risk. The risk replay estimates workload states, holding times and power tails, then uses a one-second battery feedback controller. | Uses the common local protection and emergency resources available at the surviving ports. | [Risk and feedback model](../case_studies/dispatch_and_control/literature_risk_control.py) · [Shared dispatch implementation](../case_studies/dispatch_and_control/dispatch.py) |
+| M2 | Schedules time-shiftable jobs and uses spatial placement on the common computing system. | Reroutes power and moves work subject to surviving capacity, checkpoint availability and link constraints. The source paper's CPU-frequency model has a separate benchmark on its original equipment parameters. | [Rack and supply transfer](../simulation_platform/network_and_compute/rack_transfer.py) · [Checkpoint model](../simulation_platform/network_and_compute/checkpoints.py) · [CPU-frequency benchmark](../case_studies/validation/source_server_frequency.py) |
+| M3 | Uses operating-point multiport dynamics, spectral response, current-dependent loss and thermal history. The normal feasible region uses the strict ablation of the inverse recovery constraint. | Applies recovery control from the physical state reached by normal scheduling. | [Operating-point equations](../simulation_platform/electrical/impedance_kernel.py) · [Dispatch and control](../case_studies/dispatch_and_control) · [Fault recovery](../case_studies/fault_recovery) |
+| M4 | Imposes post-fault successor requirements during pre-fault assignment and reserve decisions, in addition to the normal electrical and electrothermal constraints. | Replays contingency-specific port reallocation and durable service recovery from the issued pre-fault state. | [Flexibility certificates](../case_studies/flexibility_domains) · [Recovery case replay](../case_studies/fault_recovery/r6_request_replay.py) · [Mechanism audit](../case_studies/validation/method_mechanism_audit.py) |
+
+The M1 source is *Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models*. The M2 source is *Supply Restoration of Data Centers in Flexible Distribution Networks With Spatial-Temporal Regulation*. The [method manifest](../data/baseline_method_sources.json) records their DOIs and the adaptations needed for this GPU test system.
+
+For a published value, start with the [table source list](../metadata/table_sources.json). For a fresh normal operating result, inspect the [schedule meter](../case_studies/dispatch_and_control/normal_meter.py). It checks the schedule identity, the per-request population and the complete optimization clock before aggregating R5.
+

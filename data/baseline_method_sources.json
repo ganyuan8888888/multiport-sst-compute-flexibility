@@ -1,0 +1,25 @@
+{
+  "design": "All methods share the task stream, hardware, weather, grid and contingency inputs. Their decision models expose different states to the controllers; independent replay uses the same physical plant.",
+  "M1": {
+    "reference": "Xie et al., Risk-aware coordinated scheduling of battery storage and AI data centers with decoupled multi-layer AI workload models",
+    "doi": "10.1016/j.apenergy.2026.128836",
+    "sha256": "dea8661bb009d0525dbba9a070249e6e6e449b42b33c4f2dcf2a8bf9e41396e1",
+    "retained": "Task windows, aggregate risk, battery dispatch, electricity purchases and peak management. Local protection uses the shared terminal capacities after interruption.",
+    "source_replay": "Conditional on committed jobs, the GMM emissions, Weibull holding times and peaks-over-threshold tails are re-estimated. A 6 h horizon, 15 min steps and 30 paths set 95% CVaR and reserves. The online battery uses one-second metered feedback (source equations 21–47).",
+    "scope": "R17 and the R5 band-energy measurement use the one-second feedback. A full-window feedforward variant is archived separately. The risk replay conditions on job commitments and does not reproduce the complete start-time optimization of the source case."
+  },
+  "M2": {
+    "reference": "Jian et al., Supply Restoration of Data Centers in Flexible Distribution Networks With Spatial-Temporal Regulation",
+    "doi": "10.1109/TSG.2023.3286844",
+    "sha256": "1a595d059331eda7bfce651a8be13c62732f1db67fe307e5b420655ccc6fa648",
+    "retained": "Reactive temporal and spatial migration, service priorities, surviving storage, supply transfer, and network voltage and capacity limits.",
+    "scope": "Three low-voltage zones and rack transfer switches represent the flexible network. The original network topology and frequency-dependent CPU service model are not replicated device by device in the GPU study.",
+    "source_replay": "Two CPU classes from equations 3–12 and Tables V–VI are checked over ten service levels by mixed-integer and independent exhaustive solutions. The common GPU case uses training windows and placement, surviving resources and supply-transfer constraints."
+  },
+  "M3": {
+    "retained": "The normal-state controller shares the multiport frequency, working-point impedance, loss and thermal-history models with M4. The strict ablation disables the backward constraint from the post-fault successor set."
+  },
+  "M4": {
+    "unique": "Relative to M3, the post-fault successor requirements constrain the pre-fault task assignment, battery reserves and feasible operating region."
+  }
+}

@@ -1,0 +1,769 @@
+state,path,clearance_min,end_critical,end_training,training_completed,max_training_pending,by_target,design
+Interior A,000000,20.0,0,0,6,3,True,False
+Interior A,000001,20.0,0,0,6,3,True,False
+Interior A,000010,20.0,0,0,6,3,True,False
+Interior A,000011,20.0,0,0,6,3,True,False
+Interior A,000100,20.0,0,0,6,3,True,False
+Interior A,000101,20.0,0,0,6,3,True,False
+Interior A,000110,20.0,0,0,6,3,True,False
+Interior A,000111,20.0,0,0,6,3,True,False
+Interior A,001000,20.0,0,0,6,3,True,False
+Interior A,001001,20.0,0,0,6,3,True,False
+Interior A,001010,20.0,0,0,6,3,True,False
+Interior A,001011,20.0,0,0,6,3,True,False
+Interior A,001100,20.0,0,0,6,3,True,False
+Interior A,001101,20.0,0,0,6,3,True,False
+Interior A,001110,20.0,0,0,6,3,True,False
+Interior A,001111,20.0,0,0,6,3,True,False
+Interior A,010000,20.0,0,0,6,3,True,False
+Interior A,010001,20.0,0,0,6,3,True,False
+Interior A,010010,20.0,0,0,6,3,True,False
+Interior A,010011,20.0,0,0,6,3,True,False
+Interior A,010100,20.0,0,0,6,3,True,False
+Interior A,010101,20.0,0,0,6,3,True,False
+Interior A,010110,20.0,0,0,6,3,True,False
+Interior A,010111,20.0,0,0,6,3,True,False
+Interior A,011000,20.0,0,0,6,3,True,False
+Interior A,011001,20.0,0,0,6,3,True,False
+Interior A,011010,20.0,0,0,6,3,True,False
+Interior A,011011,20.0,0,0,6,3,True,False
+Interior A,011100,25.0,0,0,6,3,False,False
+Interior A,011101,25.0,0,0,6,3,False,False
+Interior A,011110,25.0,0,0,6,3,False,False
+Interior A,011111,25.0,0,0,6,3,False,False
+Interior A,100000,20.0,0,0,6,3,True,False
+Interior A,100001,20.0,0,0,6,3,True,False
+Interior A,100010,20.0,0,0,6,3,True,False
+Interior A,100011,20.0,0,0,6,3,True,False
+Interior A,100100,20.0,0,0,6,3,True,False
+Interior A,100101,20.0,0,0,6,3,True,False
+Interior A,100110,20.0,0,0,6,3,True,False
+Interior A,100111,20.0,0,0,6,3,True,False
+Interior A,101000,20.0,0,0,6,4,True,False
+Interior A,101001,20.0,0,0,6,4,True,False
+Interior A,101010,20.0,0,0,6,4,True,False
+Interior A,101011,20.0,0,0,6,4,True,False
+Interior A,101100,20.0,0,0,6,4,True,False
+Interior A,101101,20.0,0,0,6,4,True,False
+Interior A,101110,20.0,0,0,6,4,True,False
+Interior A,101111,20.0,0,0,6,4,True,False
+Interior A,110000,20.0,0,0,6,4,True,False
+Interior A,110001,20.0,0,0,6,4,True,False
+Interior A,110010,20.0,0,0,6,4,True,False
+Interior A,110011,20.0,0,0,6,4,True,False
+Interior A,110100,20.0,0,0,6,4,True,False
+Interior A,110101,20.0,0,0,6,4,True,False
+Interior A,110110,20.0,0,0,6,4,True,False
+Interior A,110111,20.0,0,0,6,4,True,False
+Interior A,111000,25.0,0,0,6,4,False,False
+Interior A,111001,25.0,0,0,6,4,False,False
+Interior A,111010,25.0,0,0,6,4,False,False
+Interior A,111011,25.0,0,0,6,4,False,False
+Interior A,111100,25.0,0,0,6,4,False,False
+Interior A,111101,25.0,0,0,6,4,False,False
+Interior A,111110,25.0,0,0,6,4,False,False
+Interior A,111111,25.0,0,0,6,4,False,False
+Interior A,000000,15.0,0,0,6,2,True,True
+Interior A,000001,15.0,0,0,6,2,True,True
+Interior A,000010,15.0,0,0,6,2,True,True
+Interior A,000011,15.0,0,0,6,2,True,True
+Interior A,000100,15.0,0,0,6,2,True,True
+Interior A,000101,15.0,0,0,6,2,True,True
+Interior A,000110,15.0,0,0,6,2,True,True
+Interior A,000111,15.0,0,0,6,2,True,True
+Interior A,001000,20.0,0,0,6,2,True,True
+Interior A,001001,20.0,0,0,6,2,True,True
+Interior A,001010,20.0,0,0,6,2,True,True
+Interior A,001011,20.0,0,0,6,2,True,True
+Interior A,001100,20.0,0,0,6,2,True,True
+Interior A,001101,20.0,0,0,6,2,True,True
+Interior A,001110,20.0,0,0,6,2,True,True
+Interior A,001111,20.0,0,0,6,2,True,True
+Interior A,010000,20.0,0,0,6,3,True,True
+Interior A,010001,20.0,0,0,6,3,True,True
+Interior A,010010,20.0,0,0,6,3,True,True
+Interior A,010011,20.0,0,0,6,3,True,True
+Interior A,010100,20.0,0,0,6,3,True,True
+Interior A,010101,20.0,0,0,6,3,True,True
+Interior A,010110,20.0,0,0,6,3,True,True
+Interior A,010111,20.0,0,0,6,3,True,True
+Interior A,011000,20.0,0,0,6,3,True,True
+Interior A,011001,20.0,0,0,6,3,True,True
+Interior A,011010,20.0,0,0,6,3,True,True
+Interior A,011011,20.0,0,0,6,3,True,True
+Interior A,011100,20.0,0,0,6,3,True,True
+Interior A,011101,20.0,0,0,6,3,True,True
+Interior A,011110,20.0,0,0,6,3,True,True
+Interior A,011111,20.0,0,0,6,3,True,True
+Interior A,100000,20.0,0,0,6,3,True,True
+Interior A,100001,20.0,0,0,6,3,True,True
+Interior A,100010,20.0,0,0,6,3,True,True
+Interior A,100011,20.0,0,0,6,3,True,True
+Interior A,100100,20.0,0,0,6,3,True,True
+Interior A,100101,20.0,0,0,6,3,True,True
+Interior A,100110,20.0,0,0,6,3,True,True
+Interior A,100111,20.0,0,0,6,3,True,True
+Interior A,101000,20.0,0,0,6,3,True,True
+Interior A,101001,20.0,0,0,6,3,True,True
+Interior A,101010,20.0,0,0,6,3,True,True
+Interior A,101011,20.0,0,0,6,3,True,True
+Interior A,101100,20.0,0,0,6,3,True,True
+Interior A,101101,20.0,0,0,6,3,True,True
+Interior A,101110,20.0,0,0,6,3,True,True
+Interior A,101111,20.0,0,0,6,3,True,True
+Interior A,110000,20.0,0,0,6,3,True,True
+Interior A,110001,20.0,0,0,6,3,True,True
+Interior A,110010,20.0,0,0,6,3,True,True
+Interior A,110011,20.0,0,0,6,3,True,True
+Interior A,110100,20.0,0,0,6,3,True,True
+Interior A,110101,20.0,0,0,6,3,True,True
+Interior A,110110,20.0,0,0,6,3,True,True
+Interior A,110111,20.0,0,0,6,3,True,True
+Interior A,111000,20.0,0,0,6,4,True,True
+Interior A,111001,20.0,0,0,6,4,True,True
+Interior A,111010,20.0,0,0,6,4,True,True
+Interior A,111011,20.0,0,0,6,4,True,True
+Interior A,111100,20.0,0,0,6,4,True,True
+Interior A,111101,20.0,0,0,6,4,True,True
+Interior A,111110,20.0,0,0,6,4,True,True
+Interior A,111111,20.0,0,0,6,4,True,True
+Interior B,000000,15.0,0,0,6,2,True,False
+Interior B,000001,15.0,0,0,6,2,True,False
+Interior B,000010,15.0,0,0,6,2,True,False
+Interior B,000011,15.0,0,0,6,2,True,False
+Interior B,000100,15.0,0,0,6,2,True,False
+Interior B,000101,15.0,0,0,6,2,True,False
+Interior B,000110,15.0,0,0,6,2,True,False
+Interior B,000111,15.0,0,0,6,2,True,False
+Interior B,001000,15.0,0,0,6,2,True,False
+Interior B,001001,15.0,0,0,6,2,True,False
+Interior B,001010,15.0,0,0,6,2,True,False
+Interior B,001011,15.0,0,0,6,2,True,False
+Interior B,001100,15.0,0,0,6,2,True,False
+Interior B,001101,15.0,0,0,6,2,True,False
+Interior B,001110,15.0,0,0,6,2,True,False
+Interior B,001111,15.0,0,0,6,2,True,False
+Interior B,010000,15.0,0,0,6,3,True,False
+Interior B,010001,15.0,0,0,6,3,True,False
+Interior B,010010,15.0,0,0,6,3,True,False
+Interior B,010011,15.0,0,0,6,3,True,False
+Interior B,010100,15.0,0,0,6,3,True,False
+Interior B,010101,15.0,0,0,6,3,True,False
+Interior B,010110,15.0,0,0,6,3,True,False
+Interior B,010111,15.0,0,0,6,3,True,False
+Interior B,011000,20.0,0,0,6,3,True,False
+Interior B,011001,20.0,0,0,6,3,True,False
+Interior B,011010,20.0,0,0,6,3,True,False
+Interior B,011011,20.0,0,0,6,3,True,False
+Interior B,011100,20.0,0,0,6,3,True,False
+Interior B,011101,20.0,0,0,6,3,True,False
+Interior B,011110,20.0,0,0,6,3,True,False
+Interior B,011111,20.0,0,0,6,3,True,False
+Interior B,100000,15.0,0,0,6,2,True,False
+Interior B,100001,15.0,0,0,6,2,True,False
+Interior B,100010,15.0,0,0,6,2,True,False
+Interior B,100011,15.0,0,0,6,2,True,False
+Interior B,100100,15.0,0,0,6,2,True,False
+Interior B,100101,15.0,0,0,6,2,True,False
+Interior B,100110,15.0,0,0,6,2,True,False
+Interior B,100111,15.0,0,0,6,2,True,False
+Interior B,101000,20.0,0,0,6,2,True,False
+Interior B,101001,20.0,0,0,6,2,True,False
+Interior B,101010,20.0,0,0,6,2,True,False
+Interior B,101011,20.0,0,0,6,2,True,False
+Interior B,101100,20.0,0,0,6,2,True,False
+Interior B,101101,20.0,0,0,6,2,True,False
+Interior B,101110,20.0,0,0,6,2,True,False
+Interior B,101111,20.0,0,0,6,2,True,False
+Interior B,110000,20.0,0,0,6,3,True,False
+Interior B,110001,20.0,0,0,6,3,True,False
+Interior B,110010,20.0,0,0,6,3,True,False
+Interior B,110011,20.0,0,0,6,3,True,False
+Interior B,110100,20.0,0,0,6,3,True,False
+Interior B,110101,20.0,0,0,6,3,True,False
+Interior B,110110,20.0,0,0,6,3,True,False
+Interior B,110111,20.0,0,0,6,3,True,False
+Interior B,111000,20.0,0,0,6,4,True,False
+Interior B,111001,20.0,0,0,6,4,True,False
+Interior B,111010,20.0,0,0,6,4,True,False
+Interior B,111011,20.0,0,0,6,4,True,False
+Interior B,111100,20.0,0,0,6,4,True,False
+Interior B,111101,20.0,0,0,6,4,True,False
+Interior B,111110,20.0,0,0,6,4,True,False
+Interior B,111111,20.0,0,0,6,4,True,False
+Interior B,000000,15.0,0,0,6,2,True,True
+Interior B,000001,15.0,0,0,6,2,True,True
+Interior B,000010,15.0,0,0,6,2,True,True
+Interior B,000011,15.0,0,0,6,2,True,True
+Interior B,000100,15.0,0,0,6,2,True,True
+Interior B,000101,15.0,0,0,6,2,True,True
+Interior B,000110,15.0,0,0,6,2,True,True
+Interior B,000111,15.0,0,0,6,2,True,True
+Interior B,001000,15.0,0,0,6,2,True,True
+Interior B,001001,15.0,0,0,6,2,True,True
+Interior B,001010,15.0,0,0,6,2,True,True
+Interior B,001011,15.0,0,0,6,2,True,True
+Interior B,001100,15.0,0,0,6,2,True,True
+Interior B,001101,15.0,0,0,6,2,True,True
+Interior B,001110,15.0,0,0,6,2,True,True
+Interior B,001111,15.0,0,0,6,2,True,True
+Interior B,010000,15.0,0,0,6,3,True,True
+Interior B,010001,15.0,0,0,6,3,True,True
+Interior B,010010,15.0,0,0,6,3,True,True
+Interior B,010011,15.0,0,0,6,3,True,True
+Interior B,010100,15.0,0,0,6,3,True,True
+Interior B,010101,15.0,0,0,6,3,True,True
+Interior B,010110,15.0,0,0,6,3,True,True
+Interior B,010111,15.0,0,0,6,3,True,True
+Interior B,011000,20.0,0,0,6,3,True,True
+Interior B,011001,20.0,0,0,6,3,True,True
+Interior B,011010,20.0,0,0,6,3,True,True
+Interior B,011011,20.0,0,0,6,3,True,True
+Interior B,011100,20.0,0,0,6,3,True,True
+Interior B,011101,20.0,0,0,6,3,True,True
+Interior B,011110,20.0,0,0,6,3,True,True
+Interior B,011111,20.0,0,0,6,3,True,True
+Interior B,100000,15.0,0,0,6,2,True,True
+Interior B,100001,15.0,0,0,6,2,True,True
+Interior B,100010,15.0,0,0,6,2,True,True
+Interior B,100011,15.0,0,0,6,2,True,True
+Interior B,100100,15.0,0,0,6,2,True,True
+Interior B,100101,15.0,0,0,6,2,True,True
+Interior B,100110,15.0,0,0,6,2,True,True
+Interior B,100111,15.0,0,0,6,2,True,True
+Interior B,101000,20.0,0,0,6,2,True,True
+Interior B,101001,20.0,0,0,6,2,True,True
+Interior B,101010,20.0,0,0,6,2,True,True
+Interior B,101011,20.0,0,0,6,2,True,True
+Interior B,101100,20.0,0,0,6,2,True,True
+Interior B,101101,20.0,0,0,6,2,True,True
+Interior B,101110,20.0,0,0,6,2,True,True
+Interior B,101111,20.0,0,0,6,2,True,True
+Interior B,110000,20.0,0,0,6,3,True,True
+Interior B,110001,20.0,0,0,6,3,True,True
+Interior B,110010,20.0,0,0,6,3,True,True
+Interior B,110011,20.0,0,0,6,3,True,True
+Interior B,110100,20.0,0,0,6,3,True,True
+Interior B,110101,20.0,0,0,6,3,True,True
+Interior B,110110,20.0,0,0,6,3,True,True
+Interior B,110111,20.0,0,0,6,3,True,True
+Interior B,111000,20.0,0,0,6,4,True,True
+Interior B,111001,20.0,0,0,6,4,True,True
+Interior B,111010,20.0,0,0,6,4,True,True
+Interior B,111011,20.0,0,0,6,4,True,True
+Interior B,111100,20.0,0,0,6,4,True,True
+Interior B,111101,20.0,0,0,6,4,True,True
+Interior B,111110,20.0,0,0,6,4,True,True
+Interior B,111111,20.0,0,0,6,4,True,True
+Boundary C,000000,15.0,0,0,6,2,True,False
+Boundary C,000001,15.0,0,0,6,2,True,False
+Boundary C,000010,15.0,0,0,6,2,True,False
+Boundary C,000011,15.0,0,0,6,2,True,False
+Boundary C,000100,15.0,0,0,6,2,True,False
+Boundary C,000101,15.0,0,0,6,2,True,False
+Boundary C,000110,15.0,0,0,6,2,True,False
+Boundary C,000111,15.0,0,0,6,2,True,False
+Boundary C,001000,20.0,0,0,6,2,True,False
+Boundary C,001001,20.0,0,0,6,2,True,False
+Boundary C,001010,20.0,0,0,6,2,True,False
+Boundary C,001011,20.0,0,0,6,2,True,False
+Boundary C,001100,20.0,0,0,6,2,True,False
+Boundary C,001101,20.0,0,0,6,2,True,False
+Boundary C,001110,20.0,0,0,6,2,True,False
+Boundary C,001111,20.0,0,0,6,2,True,False
+Boundary C,010000,15.0,0,0,6,3,True,False
+Boundary C,010001,15.0,0,0,6,3,True,False
+Boundary C,010010,15.0,0,0,6,3,True,False
+Boundary C,010011,15.0,0,0,6,3,True,False
+Boundary C,010100,15.0,0,0,6,3,True,False
+Boundary C,010101,15.0,0,0,6,3,True,False
+Boundary C,010110,15.0,0,0,6,3,True,False
+Boundary C,010111,15.0,0,0,6,3,True,False
+Boundary C,011000,20.0,0,0,6,3,True,False
+Boundary C,011001,20.0,0,0,6,3,True,False
+Boundary C,011010,20.0,0,0,6,3,True,False
+Boundary C,011011,20.0,0,0,6,3,True,False
+Boundary C,011100,20.0,0,0,6,3,True,False
+Boundary C,011101,20.0,0,0,6,3,True,False
+Boundary C,011110,20.0,0,0,6,3,True,False
+Boundary C,011111,20.0,0,0,6,3,True,False
+Boundary C,100000,15.0,0,0,6,3,True,False
+Boundary C,100001,15.0,0,0,6,3,True,False
+Boundary C,100010,15.0,0,0,6,3,True,False
+Boundary C,100011,15.0,0,0,6,3,True,False
+Boundary C,100100,15.0,0,0,6,3,True,False
+Boundary C,100101,15.0,0,0,6,3,True,False
+Boundary C,100110,15.0,0,0,6,3,True,False
+Boundary C,100111,15.0,0,0,6,3,True,False
+Boundary C,101000,20.0,0,0,6,3,True,False
+Boundary C,101001,20.0,0,0,6,3,True,False
+Boundary C,101010,20.0,0,0,6,3,True,False
+Boundary C,101011,20.0,0,0,6,3,True,False
+Boundary C,101100,20.0,0,0,6,3,True,False
+Boundary C,101101,20.0,0,0,6,3,True,False
+Boundary C,101110,20.0,0,0,6,3,True,False
+Boundary C,101111,20.0,0,0,6,3,True,False
+Boundary C,110000,20.0,0,0,6,3,True,False
+Boundary C,110001,20.0,0,0,6,3,True,False
+Boundary C,110010,20.0,0,0,6,3,True,False
+Boundary C,110011,20.0,0,0,6,3,True,False
+Boundary C,110100,20.0,0,0,6,3,True,False
+Boundary C,110101,20.0,0,0,6,3,True,False
+Boundary C,110110,20.0,0,0,6,3,True,False
+Boundary C,110111,20.0,0,0,6,3,True,False
+Boundary C,111000,25.0,0,0,6,4,False,False
+Boundary C,111001,25.0,0,0,6,4,False,False
+Boundary C,111010,25.0,0,0,6,4,False,False
+Boundary C,111011,25.0,0,0,6,4,False,False
+Boundary C,111100,25.0,0,0,6,4,False,False
+Boundary C,111101,25.0,0,0,6,4,False,False
+Boundary C,111110,25.0,0,0,6,4,False,False
+Boundary C,111111,25.0,0,0,6,4,False,False
+Boundary C,000000,15.0,0,0,6,2,True,True
+Boundary C,000001,15.0,0,0,6,2,True,True
+Boundary C,000010,15.0,0,0,6,2,True,True
+Boundary C,000011,15.0,0,0,6,2,True,True
+Boundary C,000100,15.0,0,0,6,2,True,True
+Boundary C,000101,15.0,0,0,6,2,True,True
+Boundary C,000110,15.0,0,0,6,2,True,True
+Boundary C,000111,15.0,0,0,6,2,True,True
+Boundary C,001000,15.0,0,0,6,2,True,True
+Boundary C,001001,15.0,0,0,6,2,True,True
+Boundary C,001010,15.0,0,0,6,2,True,True
+Boundary C,001011,15.0,0,0,6,2,True,True
+Boundary C,001100,15.0,0,0,6,2,True,True
+Boundary C,001101,15.0,0,0,6,2,True,True
+Boundary C,001110,15.0,0,0,6,2,True,True
+Boundary C,001111,15.0,0,0,6,2,True,True
+Boundary C,010000,15.0,0,0,6,3,True,True
+Boundary C,010001,15.0,0,0,6,3,True,True
+Boundary C,010010,15.0,0,0,6,3,True,True
+Boundary C,010011,15.0,0,0,6,3,True,True
+Boundary C,010100,15.0,0,0,6,3,True,True
+Boundary C,010101,15.0,0,0,6,3,True,True
+Boundary C,010110,15.0,0,0,6,3,True,True
+Boundary C,010111,15.0,0,0,6,3,True,True
+Boundary C,011000,20.0,0,0,6,3,True,True
+Boundary C,011001,20.0,0,0,6,3,True,True
+Boundary C,011010,20.0,0,0,6,3,True,True
+Boundary C,011011,20.0,0,0,6,3,True,True
+Boundary C,011100,20.0,0,0,6,3,True,True
+Boundary C,011101,20.0,0,0,6,3,True,True
+Boundary C,011110,20.0,0,0,6,3,True,True
+Boundary C,011111,20.0,0,0,6,3,True,True
+Boundary C,100000,15.0,0,0,6,2,True,True
+Boundary C,100001,15.0,0,0,6,2,True,True
+Boundary C,100010,15.0,0,0,6,2,True,True
+Boundary C,100011,15.0,0,0,6,2,True,True
+Boundary C,100100,15.0,0,0,6,2,True,True
+Boundary C,100101,15.0,0,0,6,2,True,True
+Boundary C,100110,15.0,0,0,6,2,True,True
+Boundary C,100111,15.0,0,0,6,2,True,True
+Boundary C,101000,20.0,0,0,6,2,True,True
+Boundary C,101001,20.0,0,0,6,2,True,True
+Boundary C,101010,20.0,0,0,6,2,True,True
+Boundary C,101011,20.0,0,0,6,2,True,True
+Boundary C,101100,20.0,0,0,6,2,True,True
+Boundary C,101101,20.0,0,0,6,2,True,True
+Boundary C,101110,20.0,0,0,6,2,True,True
+Boundary C,101111,20.0,0,0,6,2,True,True
+Boundary C,110000,20.0,0,0,6,3,True,True
+Boundary C,110001,20.0,0,0,6,3,True,True
+Boundary C,110010,20.0,0,0,6,3,True,True
+Boundary C,110011,20.0,0,0,6,3,True,True
+Boundary C,110100,20.0,0,0,6,3,True,True
+Boundary C,110101,20.0,0,0,6,3,True,True
+Boundary C,110110,20.0,0,0,6,3,True,True
+Boundary C,110111,20.0,0,0,6,3,True,True
+Boundary C,111000,20.0,0,0,6,3,True,True
+Boundary C,111001,20.0,0,0,6,3,True,True
+Boundary C,111010,20.0,0,0,6,3,True,True
+Boundary C,111011,20.0,0,0,6,3,True,True
+Boundary C,111100,20.0,0,0,6,3,True,True
+Boundary C,111101,20.0,0,0,6,3,True,True
+Boundary C,111110,20.0,0,0,6,3,True,True
+Boundary C,111111,20.0,0,0,6,3,True,True
+Exterior A,000000,10.0,0,0,6,1,True,False
+Exterior A,000001,10.0,0,0,6,1,True,False
+Exterior A,000010,10.0,0,0,6,1,True,False
+Exterior A,000011,10.0,0,0,6,1,True,False
+Exterior A,000100,10.0,0,0,6,1,True,False
+Exterior A,000101,10.0,0,0,6,1,True,False
+Exterior A,000110,10.0,0,0,6,1,True,False
+Exterior A,000111,10.0,0,0,6,1,True,False
+Exterior A,001000,10.0,0,0,6,1,True,False
+Exterior A,001001,10.0,0,0,6,1,True,False
+Exterior A,001010,10.0,0,0,6,1,True,False
+Exterior A,001011,10.0,0,0,6,1,True,False
+Exterior A,001100,10.0,0,0,6,1,True,False
+Exterior A,001101,10.0,0,0,6,1,True,False
+Exterior A,001110,10.0,0,0,6,1,True,False
+Exterior A,001111,10.0,0,0,6,1,True,False
+Exterior A,010000,15.0,0,0,6,1,True,False
+Exterior A,010001,15.0,0,0,6,1,True,False
+Exterior A,010010,15.0,0,0,6,1,True,False
+Exterior A,010011,15.0,0,0,6,1,True,False
+Exterior A,010100,15.0,0,0,6,1,True,False
+Exterior A,010101,15.0,0,0,6,1,True,False
+Exterior A,010110,15.0,0,0,6,1,True,False
+Exterior A,010111,15.0,0,0,6,1,True,False
+Exterior A,011000,15.0,0,0,6,1,True,False
+Exterior A,011001,15.0,0,0,6,1,True,False
+Exterior A,011010,15.0,0,0,6,1,True,False
+Exterior A,011011,15.0,0,0,6,1,True,False
+Exterior A,011100,15.0,0,0,6,1,True,False
+Exterior A,011101,15.0,0,0,6,1,True,False
+Exterior A,011110,15.0,0,0,6,1,True,False
+Exterior A,011111,15.0,0,0,6,1,True,False
+Exterior A,100000,15.0,0,0,6,2,True,False
+Exterior A,100001,15.0,0,0,6,2,True,False
+Exterior A,100010,15.0,0,0,6,2,True,False
+Exterior A,100011,15.0,0,0,6,2,True,False
+Exterior A,100100,15.0,0,0,6,2,True,False
+Exterior A,100101,15.0,0,0,6,2,True,False
+Exterior A,100110,15.0,0,0,6,2,True,False
+Exterior A,100111,15.0,0,0,6,2,True,False
+Exterior A,101000,15.0,0,0,6,2,True,False
+Exterior A,101001,15.0,0,0,6,2,True,False
+Exterior A,101010,15.0,0,0,6,2,True,False
+Exterior A,101011,15.0,0,0,6,2,True,False
+Exterior A,101100,15.0,0,0,6,2,True,False
+Exterior A,101101,15.0,0,0,6,2,True,False
+Exterior A,101110,15.0,0,0,6,2,True,False
+Exterior A,101111,15.0,0,0,6,2,True,False
+Exterior A,110000,15.0,0,0,6,3,True,False
+Exterior A,110001,15.0,0,0,6,3,True,False
+Exterior A,110010,15.0,0,0,6,3,True,False
+Exterior A,110011,15.0,0,0,6,3,True,False
+Exterior A,110100,15.0,0,0,6,3,True,False
+Exterior A,110101,15.0,0,0,6,3,True,False
+Exterior A,110110,15.0,0,0,6,3,True,False
+Exterior A,110111,15.0,0,0,6,3,True,False
+Exterior A,111000,20.0,0,0,6,3,True,False
+Exterior A,111001,20.0,0,0,6,3,True,False
+Exterior A,111010,20.0,0,0,6,3,True,False
+Exterior A,111011,20.0,0,0,6,3,True,False
+Exterior A,111100,20.0,0,0,6,3,True,False
+Exterior A,111101,20.0,0,0,6,3,True,False
+Exterior A,111110,20.0,0,0,6,3,True,False
+Exterior A,111111,,1,0,6,3,False,False
+Exterior A,000000,10.0,0,0,6,1,True,True
+Exterior A,000001,10.0,0,0,6,1,True,True
+Exterior A,000010,10.0,0,0,6,1,True,True
+Exterior A,000011,10.0,0,0,6,1,True,True
+Exterior A,000100,10.0,0,0,6,1,True,True
+Exterior A,000101,10.0,0,0,6,1,True,True
+Exterior A,000110,10.0,0,0,6,1,True,True
+Exterior A,000111,10.0,0,0,6,1,True,True
+Exterior A,001000,10.0,0,0,6,1,True,True
+Exterior A,001001,10.0,0,0,6,1,True,True
+Exterior A,001010,10.0,0,0,6,1,True,True
+Exterior A,001011,10.0,0,0,6,1,True,True
+Exterior A,001100,10.0,0,0,6,1,True,True
+Exterior A,001101,10.0,0,0,6,1,True,True
+Exterior A,001110,10.0,0,0,6,1,True,True
+Exterior A,001111,10.0,0,0,6,1,True,True
+Exterior A,010000,10.0,0,0,6,1,True,True
+Exterior A,010001,10.0,0,0,6,1,True,True
+Exterior A,010010,10.0,0,0,6,1,True,True
+Exterior A,010011,10.0,0,0,6,1,True,True
+Exterior A,010100,10.0,0,0,6,1,True,True
+Exterior A,010101,10.0,0,0,6,1,True,True
+Exterior A,010110,10.0,0,0,6,1,True,True
+Exterior A,010111,10.0,0,0,6,1,True,True
+Exterior A,011000,10.0,0,0,6,1,True,True
+Exterior A,011001,10.0,0,0,6,1,True,True
+Exterior A,011010,10.0,0,0,6,1,True,True
+Exterior A,011011,10.0,0,0,6,1,True,True
+Exterior A,011100,10.0,0,0,6,1,True,True
+Exterior A,011101,10.0,0,0,6,1,True,True
+Exterior A,011110,10.0,0,0,6,1,True,True
+Exterior A,011111,10.0,0,0,6,1,True,True
+Exterior A,100000,10.0,0,0,6,2,True,True
+Exterior A,100001,10.0,0,0,6,2,True,True
+Exterior A,100010,10.0,0,0,6,2,True,True
+Exterior A,100011,10.0,0,0,6,2,True,True
+Exterior A,100100,10.0,0,0,6,2,True,True
+Exterior A,100101,10.0,0,0,6,2,True,True
+Exterior A,100110,10.0,0,0,6,2,True,True
+Exterior A,100111,10.0,0,0,6,2,True,True
+Exterior A,101000,10.0,0,0,6,2,True,True
+Exterior A,101001,10.0,0,0,6,2,True,True
+Exterior A,101010,10.0,0,0,6,2,True,True
+Exterior A,101011,10.0,0,0,6,2,True,True
+Exterior A,101100,10.0,0,0,6,2,True,True
+Exterior A,101101,10.0,0,0,6,2,True,True
+Exterior A,101110,10.0,0,0,6,2,True,True
+Exterior A,101111,10.0,0,0,6,2,True,True
+Exterior A,110000,10.0,0,0,6,2,True,True
+Exterior A,110001,10.0,0,0,6,2,True,True
+Exterior A,110010,10.0,0,0,6,2,True,True
+Exterior A,110011,10.0,0,0,6,2,True,True
+Exterior A,110100,10.0,0,0,6,2,True,True
+Exterior A,110101,10.0,0,0,6,2,True,True
+Exterior A,110110,10.0,0,0,6,2,True,True
+Exterior A,110111,10.0,0,0,6,2,True,True
+Exterior A,111000,10.0,0,0,6,2,True,True
+Exterior A,111001,10.0,0,0,6,2,True,True
+Exterior A,111010,10.0,0,0,6,2,True,True
+Exterior A,111011,10.0,0,0,6,2,True,True
+Exterior A,111100,10.0,0,0,6,2,True,True
+Exterior A,111101,10.0,0,0,6,2,True,True
+Exterior A,111110,10.0,0,0,6,2,True,True
+Exterior A,111111,10.0,0,0,6,2,True,True
+Hot state B,000000,5.0,0,0,6,1,True,False
+Hot state B,000001,5.0,0,0,6,1,True,False
+Hot state B,000010,5.0,0,0,6,1,True,False
+Hot state B,000011,5.0,0,0,6,1,True,False
+Hot state B,000100,5.0,0,0,6,1,True,False
+Hot state B,000101,5.0,0,0,6,1,True,False
+Hot state B,000110,5.0,0,0,6,1,True,False
+Hot state B,000111,5.0,0,0,6,1,True,False
+Hot state B,001000,5.0,0,0,6,1,True,False
+Hot state B,001001,5.0,0,0,6,1,True,False
+Hot state B,001010,5.0,0,0,6,1,True,False
+Hot state B,001011,5.0,0,0,6,1,True,False
+Hot state B,001100,5.0,0,0,6,1,True,False
+Hot state B,001101,5.0,0,0,6,1,True,False
+Hot state B,001110,5.0,0,0,6,1,True,False
+Hot state B,001111,5.0,0,0,6,1,True,False
+Hot state B,010000,5.0,0,0,6,1,True,False
+Hot state B,010001,5.0,0,0,6,1,True,False
+Hot state B,010010,5.0,0,0,6,1,True,False
+Hot state B,010011,5.0,0,0,6,1,True,False
+Hot state B,010100,5.0,0,0,6,1,True,False
+Hot state B,010101,5.0,0,0,6,1,True,False
+Hot state B,010110,5.0,0,0,6,1,True,False
+Hot state B,010111,5.0,0,0,6,1,True,False
+Hot state B,011000,5.0,0,0,6,1,True,False
+Hot state B,011001,5.0,0,0,6,1,True,False
+Hot state B,011010,5.0,0,0,6,1,True,False
+Hot state B,011011,5.0,0,0,6,1,True,False
+Hot state B,011100,5.0,0,0,6,1,True,False
+Hot state B,011101,5.0,0,0,6,1,True,False
+Hot state B,011110,5.0,0,0,6,1,True,False
+Hot state B,011111,5.0,0,0,6,1,True,False
+Hot state B,100000,10.0,0,0,6,2,True,False
+Hot state B,100001,10.0,0,0,6,2,True,False
+Hot state B,100010,10.0,0,0,6,2,True,False
+Hot state B,100011,10.0,0,0,6,2,True,False
+Hot state B,100100,10.0,0,0,6,2,True,False
+Hot state B,100101,10.0,0,0,6,2,True,False
+Hot state B,100110,10.0,0,0,6,2,True,False
+Hot state B,100111,10.0,0,0,6,2,True,False
+Hot state B,101000,10.0,0,0,6,2,True,False
+Hot state B,101001,10.0,0,0,6,2,True,False
+Hot state B,101010,10.0,0,0,6,2,True,False
+Hot state B,101011,10.0,0,0,6,2,True,False
+Hot state B,101100,10.0,0,0,6,2,True,False
+Hot state B,101101,10.0,0,0,6,2,True,False
+Hot state B,101110,10.0,0,0,6,2,True,False
+Hot state B,101111,10.0,0,0,6,2,True,False
+Hot state B,110000,10.0,0,0,6,2,True,False
+Hot state B,110001,10.0,0,0,6,2,True,False
+Hot state B,110010,10.0,0,0,6,2,True,False
+Hot state B,110011,10.0,0,0,6,2,True,False
+Hot state B,110100,10.0,0,0,6,2,True,False
+Hot state B,110101,10.0,0,0,6,2,True,False
+Hot state B,110110,10.0,0,0,6,2,True,False
+Hot state B,110111,10.0,0,0,6,2,True,False
+Hot state B,111000,10.0,0,0,6,2,True,False
+Hot state B,111001,10.0,0,0,6,2,True,False
+Hot state B,111010,10.0,0,0,6,2,True,False
+Hot state B,111011,10.0,0,0,6,2,True,False
+Hot state B,111100,10.0,0,0,6,2,True,False
+Hot state B,111101,10.0,0,0,6,2,True,False
+Hot state B,111110,10.0,0,0,6,2,True,False
+Hot state B,111111,10.0,0,0,6,2,True,False
+Hot state B,000000,5.0,0,0,6,1,True,True
+Hot state B,000001,5.0,0,0,6,1,True,True
+Hot state B,000010,5.0,0,0,6,1,True,True
+Hot state B,000011,5.0,0,0,6,1,True,True
+Hot state B,000100,5.0,0,0,6,1,True,True
+Hot state B,000101,5.0,0,0,6,1,True,True
+Hot state B,000110,5.0,0,0,6,1,True,True
+Hot state B,000111,5.0,0,0,6,1,True,True
+Hot state B,001000,5.0,0,0,6,1,True,True
+Hot state B,001001,5.0,0,0,6,1,True,True
+Hot state B,001010,5.0,0,0,6,1,True,True
+Hot state B,001011,5.0,0,0,6,1,True,True
+Hot state B,001100,5.0,0,0,6,1,True,True
+Hot state B,001101,5.0,0,0,6,1,True,True
+Hot state B,001110,5.0,0,0,6,1,True,True
+Hot state B,001111,5.0,0,0,6,1,True,True
+Hot state B,010000,5.0,0,0,6,1,True,True
+Hot state B,010001,5.0,0,0,6,1,True,True
+Hot state B,010010,5.0,0,0,6,1,True,True
+Hot state B,010011,5.0,0,0,6,1,True,True
+Hot state B,010100,5.0,0,0,6,1,True,True
+Hot state B,010101,5.0,0,0,6,1,True,True
+Hot state B,010110,5.0,0,0,6,1,True,True
+Hot state B,010111,5.0,0,0,6,1,True,True
+Hot state B,011000,5.0,0,0,6,1,True,True
+Hot state B,011001,5.0,0,0,6,1,True,True
+Hot state B,011010,5.0,0,0,6,1,True,True
+Hot state B,011011,5.0,0,0,6,1,True,True
+Hot state B,011100,5.0,0,0,6,1,True,True
+Hot state B,011101,5.0,0,0,6,1,True,True
+Hot state B,011110,5.0,0,0,6,1,True,True
+Hot state B,011111,5.0,0,0,6,1,True,True
+Hot state B,100000,10.0,0,0,6,2,True,True
+Hot state B,100001,10.0,0,0,6,2,True,True
+Hot state B,100010,10.0,0,0,6,2,True,True
+Hot state B,100011,10.0,0,0,6,2,True,True
+Hot state B,100100,10.0,0,0,6,2,True,True
+Hot state B,100101,10.0,0,0,6,2,True,True
+Hot state B,100110,10.0,0,0,6,2,True,True
+Hot state B,100111,10.0,0,0,6,2,True,True
+Hot state B,101000,10.0,0,0,6,2,True,True
+Hot state B,101001,10.0,0,0,6,2,True,True
+Hot state B,101010,10.0,0,0,6,2,True,True
+Hot state B,101011,10.0,0,0,6,2,True,True
+Hot state B,101100,10.0,0,0,6,2,True,True
+Hot state B,101101,10.0,0,0,6,2,True,True
+Hot state B,101110,10.0,0,0,6,2,True,True
+Hot state B,101111,10.0,0,0,6,2,True,True
+Hot state B,110000,10.0,0,0,6,2,True,True
+Hot state B,110001,10.0,0,0,6,2,True,True
+Hot state B,110010,10.0,0,0,6,2,True,True
+Hot state B,110011,10.0,0,0,6,2,True,True
+Hot state B,110100,10.0,0,0,6,2,True,True
+Hot state B,110101,10.0,0,0,6,2,True,True
+Hot state B,110110,10.0,0,0,6,2,True,True
+Hot state B,110111,10.0,0,0,6,2,True,True
+Hot state B,111000,10.0,0,0,6,2,True,True
+Hot state B,111001,10.0,0,0,6,2,True,True
+Hot state B,111010,10.0,0,0,6,2,True,True
+Hot state B,111011,10.0,0,0,6,2,True,True
+Hot state B,111100,10.0,0,0,6,2,True,True
+Hot state B,111101,10.0,0,0,6,2,True,True
+Hot state B,111110,10.0,0,0,6,2,True,True
+Hot state B,111111,10.0,0,0,6,2,True,True
+Low storage C,000000,5.0,0,0,6,1,True,False
+Low storage C,000001,5.0,0,0,6,1,True,False
+Low storage C,000010,5.0,0,0,6,1,True,False
+Low storage C,000011,5.0,0,0,6,1,True,False
+Low storage C,000100,5.0,0,0,6,1,True,False
+Low storage C,000101,5.0,0,0,6,1,True,False
+Low storage C,000110,5.0,0,0,6,1,True,False
+Low storage C,000111,5.0,0,0,6,1,True,False
+Low storage C,001000,5.0,0,0,6,1,True,False
+Low storage C,001001,5.0,0,0,6,1,True,False
+Low storage C,001010,5.0,0,0,6,1,True,False
+Low storage C,001011,5.0,0,0,6,1,True,False
+Low storage C,001100,5.0,0,0,6,1,True,False
+Low storage C,001101,5.0,0,0,6,1,True,False
+Low storage C,001110,5.0,0,0,6,1,True,False
+Low storage C,001111,5.0,0,0,6,1,True,False
+Low storage C,010000,5.0,0,0,6,1,True,False
+Low storage C,010001,5.0,0,0,6,1,True,False
+Low storage C,010010,5.0,0,0,6,1,True,False
+Low storage C,010011,5.0,0,0,6,1,True,False
+Low storage C,010100,5.0,0,0,6,1,True,False
+Low storage C,010101,5.0,0,0,6,1,True,False
+Low storage C,010110,5.0,0,0,6,1,True,False
+Low storage C,010111,5.0,0,0,6,1,True,False
+Low storage C,011000,5.0,0,0,6,1,True,False
+Low storage C,011001,5.0,0,0,6,1,True,False
+Low storage C,011010,5.0,0,0,6,1,True,False
+Low storage C,011011,5.0,0,0,6,1,True,False
+Low storage C,011100,5.0,0,0,6,1,True,False
+Low storage C,011101,5.0,0,0,6,1,True,False
+Low storage C,011110,5.0,0,0,6,1,True,False
+Low storage C,011111,5.0,0,0,6,1,True,False
+Low storage C,100000,10.0,0,0,6,1,True,False
+Low storage C,100001,10.0,0,0,6,1,True,False
+Low storage C,100010,10.0,0,0,6,1,True,False
+Low storage C,100011,10.0,0,0,6,1,True,False
+Low storage C,100100,10.0,0,0,6,1,True,False
+Low storage C,100101,10.0,0,0,6,1,True,False
+Low storage C,100110,10.0,0,0,6,1,True,False
+Low storage C,100111,10.0,0,0,6,1,True,False
+Low storage C,101000,10.0,0,0,6,1,True,False
+Low storage C,101001,10.0,0,0,6,1,True,False
+Low storage C,101010,10.0,0,0,6,1,True,False
+Low storage C,101011,10.0,0,0,6,1,True,False
+Low storage C,101100,10.0,0,0,6,1,True,False
+Low storage C,101101,10.0,0,0,6,1,True,False
+Low storage C,101110,10.0,0,0,6,1,True,False
+Low storage C,101111,10.0,0,0,6,1,True,False
+Low storage C,110000,15.0,0,0,6,1,True,False
+Low storage C,110001,15.0,0,0,6,1,True,False
+Low storage C,110010,15.0,0,0,6,1,True,False
+Low storage C,110011,15.0,0,0,6,1,True,False
+Low storage C,110100,15.0,0,0,6,1,True,False
+Low storage C,110101,15.0,0,0,6,1,True,False
+Low storage C,110110,15.0,0,0,6,1,True,False
+Low storage C,110111,15.0,0,0,6,1,True,False
+Low storage C,111000,20.0,0,0,6,1,True,False
+Low storage C,111001,20.0,0,0,6,1,True,False
+Low storage C,111010,20.0,0,0,6,1,True,False
+Low storage C,111011,20.0,0,0,6,1,True,False
+Low storage C,111100,20.0,0,0,6,1,True,False
+Low storage C,111101,20.0,0,0,6,1,True,False
+Low storage C,111110,20.0,0,0,6,1,True,False
+Low storage C,111111,,1,0,6,1,False,False
+Low storage C,000000,5.0,0,0,6,0,True,True
+Low storage C,000001,5.0,0,0,6,0,True,True
+Low storage C,000010,5.0,0,0,6,0,True,True
+Low storage C,000011,5.0,0,0,6,0,True,True
+Low storage C,000100,5.0,0,0,6,0,True,True
+Low storage C,000101,5.0,0,0,6,0,True,True
+Low storage C,000110,5.0,0,0,6,0,True,True
+Low storage C,000111,5.0,0,0,6,0,True,True
+Low storage C,001000,5.0,0,0,6,0,True,True
+Low storage C,001001,5.0,0,0,6,0,True,True
+Low storage C,001010,5.0,0,0,6,0,True,True
+Low storage C,001011,5.0,0,0,6,0,True,True
+Low storage C,001100,5.0,0,0,6,0,True,True
+Low storage C,001101,5.0,0,0,6,0,True,True
+Low storage C,001110,5.0,0,0,6,0,True,True
+Low storage C,001111,5.0,0,0,6,0,True,True
+Low storage C,010000,5.0,0,0,6,0,True,True
+Low storage C,010001,5.0,0,0,6,0,True,True
+Low storage C,010010,5.0,0,0,6,0,True,True
+Low storage C,010011,5.0,0,0,6,0,True,True
+Low storage C,010100,5.0,0,0,6,0,True,True
+Low storage C,010101,5.0,0,0,6,0,True,True
+Low storage C,010110,5.0,0,0,6,0,True,True
+Low storage C,010111,5.0,0,0,6,0,True,True
+Low storage C,011000,5.0,0,0,6,0,True,True
+Low storage C,011001,5.0,0,0,6,0,True,True
+Low storage C,011010,5.0,0,0,6,0,True,True
+Low storage C,011011,5.0,0,0,6,0,True,True
+Low storage C,011100,5.0,0,0,6,0,True,True
+Low storage C,011101,5.0,0,0,6,0,True,True
+Low storage C,011110,5.0,0,0,6,0,True,True
+Low storage C,011111,5.0,0,0,6,0,True,True
+Low storage C,100000,5.0,0,0,6,0,True,True
+Low storage C,100001,5.0,0,0,6,0,True,True
+Low storage C,100010,5.0,0,0,6,0,True,True
+Low storage C,100011,5.0,0,0,6,0,True,True
+Low storage C,100100,5.0,0,0,6,0,True,True
+Low storage C,100101,5.0,0,0,6,0,True,True
+Low storage C,100110,5.0,0,0,6,0,True,True
+Low storage C,100111,5.0,0,0,6,0,True,True
+Low storage C,101000,5.0,0,0,6,0,True,True
+Low storage C,101001,5.0,0,0,6,0,True,True
+Low storage C,101010,5.0,0,0,6,0,True,True
+Low storage C,101011,5.0,0,0,6,0,True,True
+Low storage C,101100,5.0,0,0,6,0,True,True
+Low storage C,101101,5.0,0,0,6,0,True,True
+Low storage C,101110,5.0,0,0,6,0,True,True
+Low storage C,101111,5.0,0,0,6,0,True,True
+Low storage C,110000,5.0,0,0,6,0,True,True
+Low storage C,110001,5.0,0,0,6,0,True,True
+Low storage C,110010,5.0,0,0,6,0,True,True
+Low storage C,110011,5.0,0,0,6,0,True,True
+Low storage C,110100,5.0,0,0,6,0,True,True
+Low storage C,110101,5.0,0,0,6,0,True,True
+Low storage C,110110,5.0,0,0,6,0,True,True
+Low storage C,110111,5.0,0,0,6,0,True,True
+Low storage C,111000,5.0,0,0,6,0,True,True
+Low storage C,111001,5.0,0,0,6,0,True,True
+Low storage C,111010,5.0,0,0,6,0,True,True
+Low storage C,111011,5.0,0,0,6,0,True,True
+Low storage C,111100,5.0,0,0,6,0,True,True
+Low storage C,111101,5.0,0,0,6,0,True,True
+Low storage C,111110,5.0,0,0,6,0,True,True
+Low storage C,111111,5.0,0,0,6,0,True,True

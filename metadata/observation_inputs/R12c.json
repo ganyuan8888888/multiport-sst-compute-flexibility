@@ -1,0 +1,8 @@
+{
+  "id": "R12c",
+  "inputs": {
+    "results/expanded_reference_points.csv": "8fe5820dc66fb008da74c9b1270aeafb4a4a01925048666412831b8ff5a3fe0c",
+    "results/issued_pressure_classes.csv": "161de9aa566fd70eb1f48b8824742c64bfdda937fe145328289b267cd96b566b",
+    "results/r4_partition_points.csv": "c19b0e2134a2431bf1a443338e585de285600c07e406c4dd26b9f57a30177712"
+  }
+}

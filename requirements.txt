@@ -1,0 +1,14 @@
+# Python 3.9. Numerical environment for the simulation platform and case studies.
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.3.3
+pyarrow==14.0.2
+PyMuPDF==1.26.5
+numba==0.60.0
+llvmlite==0.43.0
+shapely==2.0.7
+scikit-learn==1.0.2
+threadpoolctl==3.5.0
+requests==2.32.2
+opendssdirect.py==0.9.4
+casadi==3.7.2

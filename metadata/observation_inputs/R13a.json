@@ -1,0 +1,7 @@
+{
+  "id": "R13a",
+  "inputs": {
+    "results/r4_panel_local_prism_facets.csv": "430b61bc74bef24d134d12dc38c546fbe6c3436c51fc6d108342fd2f36b36d1d",
+    "results/r4_panel_local_prism_facets.npz": "a608f3d78f6be0a0f78c92531f3d7c692cb938e25197b7c6f9d1e7225620c1a1"
+  }
+}

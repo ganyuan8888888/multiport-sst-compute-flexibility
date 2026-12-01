@@ -1,0 +1,10 @@
+{
+  "B200": {
+    "Diffusion": "activity_thermal-25",
+    "LLM": "activity_thermal-25"
+  },
+  "H100": {
+    "Diffusion": "task_profile-25",
+    "LLM": "activity_thermal-25"
+  }
+}

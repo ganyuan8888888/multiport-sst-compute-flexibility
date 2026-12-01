@@ -1,0 +1,8 @@
+{
+  "id": "R07a",
+  "inputs": {
+    "results/day_M1NativeRequest.npz": "8dbe97c783aed291d02a4a75764b06d881d54e331fe2fafaf92756c7122c6415",
+    "results/day_M4VoltageExchange.npz": "7c0d3b0053159fc500ccfd879d68a6168b7781f56a1f9e73f481e6a3e97e4ab6",
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81"
+  }
+}

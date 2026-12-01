@@ -1,0 +1,13 @@
+Initial operating state,Outage,20 min margin (initial / controlled),On-time paths at 20 min (initial / controlled),Recovery P50 / worst (min),Margin gain (capacity / storage / cooling)
+Interior A,Port 1 outage,-3 / +1,"52/64
+64/64",20 / 20,6 / 0 / 0
+Interior B,Port 2 outage,0 / 0,"64/64
+64/64",15 / 20,6 / 0 / 6
+Boundary C,Port 3 outage,-2 / +4,"56/64
+64/64",15 / 20,6 / 2 / 6
+Exterior A,Port 1 outage,-1 / +5,"63/64
+64/64",10 / 10,6 / 2 / 6
+Hot state B,Port 2 outage,+2 / +2,"64/64
+64/64",5 / 10,6 / 0 / 8
+Low storage C,Port 3 outage,-1 / +5,"63/64
+64/64",5 / 5,6 / 2 / 6

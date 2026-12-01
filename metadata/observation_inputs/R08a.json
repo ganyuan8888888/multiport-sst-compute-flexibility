@@ -1,0 +1,8 @@
+{
+  "id": "R08a",
+  "inputs": {
+    "results/r5_panel_pq_continuous_shoulder.csv": "831150e3c8c355ab3b317725a936f6aac6521ccb65bd0063ee3f2069292a4dc5",
+    "results/r5_panel_pq_daily_conditioned_sections.npz": "8ed012c58adcd75cb8c6e21f39e8fc731f590e84c835c4919c80c6678bda1822",
+    "results/r5_panel_pq_display_facets.geojson": "9eb736d187fcb224b67275037a4ca099358335382cb84072564535e63e2c4ffc"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "R02d",
+  "inputs": {
+    "results/r5_panel_winding_halfhours.csv": "df8bff6fa0eeec4e772595a45b538da1e7693665bdf768385440e54a77237416"
+  }
+}

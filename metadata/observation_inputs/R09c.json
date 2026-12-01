@@ -1,0 +1,8 @@
+{
+  "id": "R09c",
+  "inputs": {
+    "results/day_M4RoutedRegulatedGrid.npz": "b3175b1e2b2d5b4e9219ff3d9a66bdb9068fb41c11d1ab0edd12fb0d951f9efc",
+    "results/r6_coupled_metrics.csv": "2dcdbf5af5204c822a07a360e6383b0e89abddb76ec80bfd582c6994117bc00f",
+    "results/r6_coupled_missions.csv": "0a0738a541e3cc0d302a400818ebf15324cc104212666f9dfdc59f07fb1f1239"
+  }
+}

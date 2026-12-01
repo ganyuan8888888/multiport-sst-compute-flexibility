@@ -1,0 +1,9 @@
+* text=auto eol=lf
+/results/** -text
+*.npz binary
+*.mat binary
+*.slx binary
+*.pdf binary
+*.parquet binary
+/publication/tables/*.csv -text
+

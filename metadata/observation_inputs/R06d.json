@@ -1,0 +1,7 @@
+{
+  "id": "R06d",
+  "inputs": {
+    "results/issued_broadband_mission_control.npz": "40a75e001f3469819e0fda04d70c461aeb46873e30559abe6c42caf866a3722b",
+    "results/issued_headroom_spectral_replay.npz": "6a193f08e0785a1cb48b9964dc36fbc8538310a192f6bc96b3d70c72f2b8bc06"
+  }
+}

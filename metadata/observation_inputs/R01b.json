@@ -1,0 +1,8 @@
+{
+  "id": "R01b",
+  "inputs": {
+    "results/r1_workload_test_pairs.npz": "89f3b50a59c9770e138bf686097c21fa5757e8964f7334cae5cd0d3323f771bb",
+    "results/r1_workload_test_sessions.csv": "7a43d46f80da5ab25f58d98d45a9ff7860c95d2c0dea861483c92ad73e4d750a",
+    "results/telemetry_stage_heldout.npz": "1f5e6516a9d156b1bc4dc448f569982fcf5eb752c99042b08937f9b4ec00d9f7"
+  }
+}

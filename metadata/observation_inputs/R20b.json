@@ -1,0 +1,8 @@
+{
+  "id": "R20b",
+  "inputs": {
+    "results/r5_panel_averaged_independent_windows.npz": "4802316ba6e4103d794325759846b68c90bb90e0053f229f16fb0f3c2a653db8",
+    "results/r5_panel_carrier_edge_comparison.npz": "1be66271d35d8ccb6e5b95296d6954ea6c518a604734ad88bceabaef4bd1743b",
+    "results/r5_panel_closed_replay_2.csv": "5023f0aed5f1e9185450847735315db105c9c8656255df15bab94893dd9824a6"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "R16b",
+  "inputs": {
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81",
+    "results/r5_request_native_slots.csv": "3424e0b3af6a3a98c7d1570c611a523193217775a4198bfbdf4e312793dbcaa2",
+    "results/r5_request_regulated_witness_local_efficient_slots.csv": "916721ce4f67e6f39aa5f20568cc7510841d6bcb4332b4282a60ef790907cc7e"
+  }
+}

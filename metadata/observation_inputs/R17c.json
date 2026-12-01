@@ -1,0 +1,10 @@
+{
+  "id": "R17c",
+  "inputs": {
+    "results/r5_panel_100kW_s.csv": "597bd7a1f3e820a162004bb49076844a2e1ce315c61fb76b547de2fe8e41ce8e",
+    "results/r5_panel_fast_M1.npz": "49e11fe5dde05b25bbc65e4df0a415c3388a9a0c633ee9fd567d867adb3a3726",
+    "results/r5_panel_fast_M2.npz": "c09e2967043fa0d180b8a154b541088ca076176122856c6555048da3d7b4ba64",
+    "results/r5_panel_fast_M3_25pct.npz": "6137f26f215be0c833e74076384397b65e80c1b969160877f08e4594f9626caa",
+    "results/r5_panel_fast_M4_25pct.npz": "fe1f2b5757cd8a5de0ce4331bf540c1fcdb86c765ab56845d692f39d020d78da"
+  }
+}

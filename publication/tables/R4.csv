@@ -1,0 +1,6 @@
+System or resolution,Certified cells,Coverage (%),Directional error (kW),False certification (%),Offline time (s),Online query time (µs)
+Small reference system,1,100.00,0.00,0.00,0.012,1.51
+Coarse partition,1,99.77,<0.01,0.00,10.891,40.58
+Medium partition,1024,100.00,<0.01,0.00,33.042,51.45
+Fine partition,4096,100.00,<0.01,0.00,124.105,40.13
+Full test system,48,100.00,0.00,0.00,9.270,0.77

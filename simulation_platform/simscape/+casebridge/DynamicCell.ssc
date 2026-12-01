@@ -1,0 +1,47 @@
+component DynamicCell
+% Four winding link with regulated load converters
+nodes
+    dc = foundation.electrical.electrical; % DC:left
+    n  = foundation.electrical.electrical; % N:right
+end
+inputs
+    gates = {[1;1;1;1],'1'}; % switching functions:left
+    demand = {[4400;5500;3900],'W'}; % server port demand:left
+    injection = {[0;0;0],'W'}; % storage command:left
+end
+outputs
+    busv = {[800;800;800],'V'}; % bus voltage:right
+    winding = {[0;0;0;0],'A'}; % winding current:right
+    battery = {[0;0;0],'A'}; % storage current:right
+end
+parameters
+    L = {diag([38 71 82 63])*1e-6+ones(4)*1.85e-3,'H'}; % Differential inductance
+    R = {[.016;.021;.024;.019],'Ohm'}; % Copper resistance
+    C = {[.084;.106;.092]/45,'F'}; % Allocated bus capacitances
+    tl = {[.004;.0028;.005],'s'}; % Point-of-load input response
+    tb = {[.018;.013;.024],'s'}; % Current-controlled storage response
+    initial = {[0;0;0;0],'A'}; % Periodic flux initialization
+    il0 = {[5;5;5],'A'}; % Load initial currents
+    ib0 = {[0;0;0],'A'}; % Storage initial currents
+end
+variables
+    i = {value=initial,priority=priority.high};
+    v = {value={[800;800;800],'V'},priority=priority.high};
+    il = {value=il0,priority=priority.high};
+    ib = {value=ib0,priority=priority.high};
+    ip={0,'A'};
+end
+branches
+    ip: dc.i -> n.i;
+end
+equations
+    ip == gates(1)*i(1);
+    L*i.der == gates.*[dc.v-n.v;v]-R.*i;
+    C.*v.der == -gates(2:4).*i(2:4)-il+ib;
+    tl.*il.der == demand./max(v,{480,'V'})-il;
+    tb.*ib.der == injection./max(v,{480,'V'})-ib;
+    busv == v;
+    winding == i;
+    battery == ib;
+end
+end

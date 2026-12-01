@@ -1,0 +1,7 @@
+{
+  "id": "R16a",
+  "inputs": {
+    "results/r5_panel_dispatch_release_daily.npz": "d509ab107b8cba7fb2157166670637965833c2e164f0d0c37e1391f7ae61726a",
+    "results/r5_panel_dispatch_release_regions.geojson": "7691a4c2645055a43bad2d25b07404dacd3093b4b174d8bc724ddbed9f2428c0"
+  }
+}

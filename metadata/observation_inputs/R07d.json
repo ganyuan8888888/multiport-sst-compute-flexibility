@@ -1,0 +1,7 @@
+{
+  "id": "R07d",
+  "inputs": {
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81",
+    "results/r5_panel_cycle_attributed_thermal_mission.csv": "97893e84d966554741447247f581b29139723ec2b7e103ab8382cb97d7722315"
+  }
+}

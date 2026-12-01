@@ -1,0 +1,8 @@
+{
+  "id": "R19b",
+  "inputs": {
+    "results/backward_forward_frontier.csv": "c7f873e7b392abcc8126ef852a92cc743d087d4ea950d758046ac45f7a5367b3",
+    "results/issued_daily_recovery_samples.csv": "c791dd23ca7f4f1e629605b209ee8e964b83c8ce3f0e86d6d91b37cdd49cc328",
+    "results/r19b_continuous_heat_threshold.csv": "f2e54b92f1b035bf88f584d6a62b8f0ff9c6afd47031d0139e17bfde7919b182"
+  }
+}

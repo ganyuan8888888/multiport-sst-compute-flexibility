@@ -1,0 +1,7 @@
+state,failed_port,capacity,energy_kWh,heat_class,debt,boundary,inverse,forward,firm_minutes
+Interior A,1,8,13.5,1,35,38,True,True,30.0
+Interior B,2,6,10.5,2,18,20,True,True,30.0
+Boundary C,3,7,9.0,2,24,24,True,True,30.0
+Exterior A,1,5,7.5,2,11,10,False,False,
+Hot state B,2,5,12.0,4,4,4,True,True,30.0
+Low storage C,3,5,1.5,2,3,2,False,False,

@@ -1,0 +1,13 @@
+section,component,files,code_lines,comment_or_doc_lines,blank_lines,physical_lines
+Simulation platform,Multiport electrical dynamics,17,2453,108,288,2849
+Simulation platform,"Device loss, heat transport and fatigue",8,886,39,105,1030
+Simulation platform,"Feeder, compute fabric and checkpoints",7,1418,64,173,1655
+Simulation platform,Time-domain replay and identification,5,605,30,71,706
+Simulation platform,MATLAB and Simscape plant models,6,238,13,0,251
+Case studies,Workload calibration and study inputs,9,1134,60,109,1303
+Case studies,Normal dispatch and coordinated control,52,6067,375,468,6910
+Case studies,Contingencies and service restoration,33,3715,168,293,4176
+Case studies,Flexibility regions and certification,34,4697,237,460,5394
+Case studies,Uncertainty and out-of-sample tests,23,2557,94,250,2901
+Case studies,Model validation and result tables,46,3872,197,293,4362
+Reproduction and repository utilities,Reproduction and repository utilities,4,395,8,31,434

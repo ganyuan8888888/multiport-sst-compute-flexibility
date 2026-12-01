@@ -1,0 +1,10 @@
+{
+  "id": "R18b",
+  "inputs": {
+    "results/device_mission_M1NativeRequest.npz": "77adc3330966754841cf64f55798e2d922b50c94388d7e5bd452a50b87baee19",
+    "results/device_mission_M2NativeRequest.npz": "36a34429eed080b5b07891360f287512cbc443c62ecdf3df0e9d85307a27268d",
+    "results/device_mission_M3NativeRequest.npz": "f3f3cc00a0d17d1769b43ae8e086bec462773547292c895da809f7543d6a71e6",
+    "results/device_mission_M4VoltageExchange.npz": "4550ffa370c0f59fa0440863e906da5f2bba647d3727dbe088f47dc4620b1218",
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81"
+  }
+}

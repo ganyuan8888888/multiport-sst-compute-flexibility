@@ -1,0 +1,51 @@
+{
+  "purpose": "Registered R7 extension separating electrical excursions and service violations under the common contingency replay.",
+  "daily_electrical": {
+    "feeder_voltage_pu": [
+      0.95,
+      1.05
+    ],
+    "feeder_branch_A": 300,
+    "internal_source": "region_certificate.SliceState at the scheduled compute and storage operating point",
+    "monitor": [
+      "Winding RMS currents",
+      "Phase shifts",
+      "Net terminal powers",
+      "Peak junction temperature",
+      "Minimum closed-loop decay rate"
+    ],
+    "counting": "One event per method and day if any of 288 intervals exceeds a physical limit. Compare the same 30 dates, retaining both electrical and service components."
+  },
+  "normal_recoverability": {
+    "source": "Theorem 2; recovery.snapshot, recovery.kernel and recovery_geometry.ForwardOracle",
+    "rule": "At each five-minute boundary, remove A, B or C in turn using the measured preceding state. Test whether a causal policy clears all branches of the six-period binary recovery game; count once per date and cross-check with the forward oracle."
+  },
+  "fault": {
+    "samples": "32 registered events, 32 independent repetitions and 32 held-out events.",
+    "electrical": "32 A and 100 °C checks plus topology-specific phase, winding, 450 kW healthy-terminal and closed-loop decay limits. Each event uses its sampled impedance.",
+    "decay_s": 6,
+    "joint": "Union of electrical excursions and undelivered critical, inference or healthy-port work at the 30 min deadline. Retain separate counts and the intersection."
+  },
+  "source_sensitivity": {
+    "source": "All three supply-voltage levels from revision_comparison_protocol.json. Hold loading, dates, currents and temperatures fixed.",
+    "scope": "Each 30-day policy uses realized reactive capability. Reoptimized days also recalculate the AC reactive control.",
+    "engineering_bound": "A day is classified as unavoidable only if a relaxed active-power and nameplate apparent-power voltage upper bound remains below 0.95 p.u. at a node."
+  },
+  "daily_forward_contingencies": {
+    "design": "Counterfactual N-1 service stress. Rotate the six event times across 30 dates, five per time. Disconnect A, B and C in turn for each method and daily policy, giving 720 branches separate from the 32 registered events.",
+    "common_inputs": "Use issued task commitments, storage and daily background. Convert common standby load from nine to three racks; retain the three-rack positions, deployed recovery rules and nominal link rate.",
+    "receipt": "Replay acknowledged task work over the physical links. Compare accelerated samples with complete pre-fault communication prefixes; retain failed-port, healthy-port and inference shortfalls."
+  },
+  "targets": {
+    "m4_percent": 0,
+    "each_comparator_strictly_above_percent": 10,
+    "daily_min_cases": 4,
+    "fault_min_cases": 4,
+    "treatment": "Evaluate every registered sample and stress level. Reported targets do not enter the solver or counting rule."
+  },
+  "m4_reactive_followup": {
+    "stage": "Controller development after observing the original source-voltage sweep; independent of the voltage upper bound.",
+    "rule": "After an actual voltage or branch-current excursion, adjust only the current interval reactive command within the inverter feasible range. Use the issued command otherwise. Replay all dates and source-voltage levels.",
+    "second_iteration": "For affected dates without an unavoidable voltage certificate, relocate storage using AC-derived active limits with fixed jobs, ramp limits, energy balance and all three contingency reserves; validate electrothermal and AC feasibility."
+  }
+}

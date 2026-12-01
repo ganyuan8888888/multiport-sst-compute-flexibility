@@ -1,0 +1,7 @@
+slot,mask_A,mask_B,mask_C,mode_A,mode_B,mode_C,unavoidable_failing_ports_in_policy_family,worst_forecast_debt,offline_worker_s
+48,3,0,1,reserved,reserved,reserved,1,1233.0,128.39500800000002
+96,1,3,0,reserved,issued,reserved,0,0.0,119.13512130000001
+144,2,1,1,issued,issued,reserved,0,0.0,121.3817459
+168,0,3,1,reserved,reserved,reserved,0,0.0,117.2395624
+216,3,2,0,reserved,reserved,reserved,1,4455.0,102.76707710000001
+252,0,1,3,reserved,reserved,reserved,0,0.0,90.89959829999998

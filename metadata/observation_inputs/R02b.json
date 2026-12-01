@@ -1,0 +1,8 @@
+{
+  "id": "R02b",
+  "inputs": {
+    "results/simscape_025ns.csv": "fbf2b79f34537ca0cde29a570c752b4257cfe7f04673d75b33b008756f78ecc2",
+    "results/simscape_gates.csv": "a17fc83b7d3f9b8485acf9f402c4ba66abde0a8d029dc8838297b98bfaba5ad1",
+    "results/simscape_initial.csv": "335358067719c19bd67a331057518fcba66ede97c7dde93978b6d88d464140f4"
+  }
+}

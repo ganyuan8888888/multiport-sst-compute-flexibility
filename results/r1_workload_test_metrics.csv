@@ -1,0 +1,3 @@
+hardware,samples,MAE_kW,RMSE_kW,max_abs_kW,relative_percent,model
+B200,180008,0.11929542715593709,0.15467765451483617,1.7320553364425197,4.389958721176057,"{""Diffusion"": ""activity_thermal-25"", ""LLM"": ""activity_thermal-25""}"
+H100,180000,0.14077001768500758,0.18125957773529855,1.0555656093910253,6.6156241567987735,"{""Diffusion"": ""task_profile-25"", ""LLM"": ""activity_thermal-25""}"

@@ -1,0 +1,3 @@
+archive,members,bytes,sha256,command
+upstream-inputs.zip,51,262755660,e5e5020cb22d5b936ca3a9bd3506afb3bf368e88bd6d8c3722bec0d72ba11423,fetch all --archive
+supplementary-calculation-records.zip,1462,445219753,4b6047e5d2c444f270031effbd65c69611bdcb572cce61f91c51dc8f30de4eef,prepare --supplement

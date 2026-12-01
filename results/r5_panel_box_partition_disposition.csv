@@ -1,0 +1,41 @@
+depth,criterion,boxes,evaluated_at_depth
+0,terminal rating,1,1
+1,terminal rating,2,2
+2,implicit branch,1,4
+2,terminal rating,3,4
+3,implicit branch,2,8
+3,terminal rating,6,8
+4,stability enclosure,1,16
+4,AFE current,5,16
+4,terminal rating,10,16
+5,stability enclosure,3,32
+5,AFE current,15,32
+5,terminal rating,14,32
+6,stability enclosure,21,64
+6,AFE current,15,64
+6,terminal rating,28,64
+7,stability enclosure,51,128
+7,AFE current,33,128
+7,terminal rating,44,128
+8,stability enclosure,119,256
+8,AFE current,77,256
+8,terminal rating,60,256
+9,stability enclosure,304,512
+9,AFE current,88,512
+9,terminal rating,120,512
+10,accepted,42,1024
+10,stability enclosure,613,1024
+10,AFE current,185,1024
+10,terminal rating,184,1024
+11,accepted,333,1964
+11,stability enclosure,982,1964
+11,AFE current,401,1964
+11,terminal rating,248,1964
+12,stability enclosure,2113,3262
+12,AFE current,596,3262
+12,accepted,57,3262
+12,terminal rating,496,3262
+13,accepted,1233,6410
+13,stability enclosure,3021,6410
+13,AFE current,1164,6410
+13,terminal rating,992,6410

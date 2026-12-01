@@ -1,0 +1,7 @@
+base_capacity,needed_capacity,extra_healthy_seats,state,failed_port,capacity,prelaunch,preparation_kWh,debt,margin20,margin30,by20,by30,p50_min,worst_min,capacity_relief,energy_relief,cooling_relief
+8,9,2,Interior A,1,9,1,1.5,35,1,11,64,64,20,20,6,0,0
+6,6,0,Interior B,2,6,0,0.0,18,0,2,64,64,15,20,6,0,6
+7,8,2,Boundary C,3,8,1,1.5,24,4,6,64,64,15,20,6,2,6
+5,6,2,Exterior A,1,6,1,1.5,11,5,5,64,64,10,10,6,2,6
+5,5,0,Hot state B,2,5,1,1.5,4,2,2,64,64,5,10,6,0,8
+5,6,2,Low storage C,3,6,0,0.0,3,5,5,64,64,5,5,6,2,6

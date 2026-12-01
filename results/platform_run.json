@@ -1,0 +1,61 @@
+{
+  "M1": {
+    "jobs": 390,
+    "windows": 288,
+    "integer_vars": 7362,
+    "rows": 4710,
+    "achieved_relative_gap": 0.006600933588932537,
+    "saved_server_slots": 8332.0,
+    "min_voltage": 0.9621233674786717,
+    "fault_paths": 1152,
+    "certified_paths": 1152,
+    "false_positive": 0,
+    "success_paths": 1152
+  },
+  "M2": {
+    "jobs": 390,
+    "windows": 288,
+    "integer_vars": 7362,
+    "rows": 4710,
+    "achieved_relative_gap": 0.009657097186120159,
+    "saved_server_slots": 8332.0,
+    "min_voltage": 0.9614861131727973,
+    "fault_paths": 1152,
+    "certified_paths": 1088,
+    "false_positive": 0,
+    "success_paths": 1151
+  },
+  "M3": {
+    "jobs": 390,
+    "windows": 288,
+    "integer_vars": 7362,
+    "rows": 4710,
+    "achieved_relative_gap": 0.006899584201856319,
+    "saved_server_slots": 8332.0,
+    "min_voltage": 0.9620182863912107,
+    "fault_paths": 1152,
+    "certified_paths": 1152,
+    "false_positive": 0,
+    "success_paths": 1152
+  },
+  "M4": {
+    "jobs": 390,
+    "windows": 288,
+    "integer_vars": 7362,
+    "rows": 7302,
+    "achieved_relative_gap": 0.007515913709626553,
+    "saved_server_slots": 8332.0,
+    "min_voltage": 0.9620377399982087,
+    "fault_paths": 1152,
+    "certified_paths": 1152,
+    "false_positive": 0,
+    "success_paths": 1152
+  },
+  "system": {
+    "published_benchmark_observations": 16,
+    "port_power_RMSE_W": 53.36518633464322,
+    "simscape_samples": 8001,
+    "windings": 4,
+    "simscape_sample_step_s": 2.5000000000000608e-08
+  }
+}

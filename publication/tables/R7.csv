@@ -1,0 +1,5 @@
+Safety violation rate,Recovery success rate (%),Median cost (USD),P95 solution time (ms)
+34.4%,65.6,0.876,815.5
+40.6%,59.4,0.907,839.5
+46.9%,53.1,0.871,829.2
+0.0%,100.0,0.910,779.3

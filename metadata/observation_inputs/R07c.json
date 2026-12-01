@@ -1,0 +1,7 @@
+{
+  "id": "R07c",
+  "inputs": {
+    "results/mission_fast_M4VoltageExchange.npz": "0f09273bb88e2a69339d9d514d9aefe58538ba6696d19f224a5f1ebc2f1332dc",
+    "results/r5_admitted_normal_metrics.csv": "427ba301e89804d9a51c4fe2f9e96b91f64907a947976f6a6c497dd611786d81"
+  }
+}

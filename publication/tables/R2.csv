@@ -1,0 +1,7 @@
+Case,Aggregate spectral difference (kW),Internal loss difference (mW),Theoretical upper bound (mW),Ideal compensation floor (mW),Constrained residual loss (mW)
+Balanced,<10⁻¹²,<0.001,<0.001,<0.001,<0.001
+Localized,<10⁻¹²,41.229,42.144,<0.001,7.199
+Zero sum,<10⁻¹²,94.270,102.049,<0.001,7.673
+Nonzero aggregate,1.650,68.503,69.990,<0.001,17.046
+Energy limited,<10⁻¹²,41.229,42.144,<0.001,7.832
+Band limited,<10⁻¹²,41.229,42.144,28.928,28.928
